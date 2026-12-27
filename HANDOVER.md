@@ -40,15 +40,20 @@ dự án OS mới, và cách bắt đầu. Đọc kèm: `ERRORS.md` (toàn bộ 
 
 ### 1.3 Máy dev
 
-- **Mac mini M4** (sau dọn dẹp 2026-12-27): Docker còn 2 volume — `a70q-mainline`
-  (tree Linux mainline 7.3.4 + out/, rebuild qua `pmos/mainline/build.sh`) và
-  `a70q-pmbwork` (pmbootstrap + **APK repo của máy**: container `a70q-repo` serve
-  `python -m http.server 8099 --directory /w/packages` — phone pmOS dùng để `apk upgrade`;
-  giữ nguyên khi máy còn chạy pmOS, decommission khi AgentNode OS thay thế).
-  Volumes `halium-src` (88 GB) + `a70q-ksrc` (14.5 GB) + images `halium-a70q:*` đã xoá
-  (tái tạo được: halium tree = sync manifest; kernel downstream = clone
-  `a70q-lineage/android_kernel_samsung_sm6150` hoặc mirror crDroid).
+- **Mac mini M4** (sau dọn dẹp + decommission pmOS 2026-12-27): Docker trống
+  (0 volume, 0 container) — user đã ngừng dùng pmOS. Đã xoá: container `a70q-repo`
+  (APK server port 8099 cho phone pmOS), volumes `a70q-pmbwork` + `a70q-mainline` +
+  `halium-src` (88 GB) + `a70q-ksrc` (14.5 GB), images `a70q-pmb`/`a70q-kbuild`/
+  `halium-a70q:*`. Mọi thứ tái tạo được: Dockerfiles nằm trong repo
+  (`pmos/pmb/Dockerfile`, `pmos/kernel/Dockerfile`), kernel downstream = clone
+  `a70q-lineage/android_kernel_samsung_sm6150` (hoặc mirror crDroid), mainline =
+  `pmos/mainline/build.sh`, blobs đã commit ở `artifacts/`.
+  Lưu ý: phone pmOS không còn `apk upgrade` (repo server đã gỡ) — nếu cần lại:
+  `docker build -t a70q-pmb pmos/pmb && docker run -d --name a70q-repo -p 8099:8099
+  -v a70q-pmbwork:/w a70q-pmb` rồi nạp packages.
   Đĩa `out/` (ảnh test) + `backups/full/` (50 partition img + sha256) giữ nguyên.
+  Image `dshots:latest` (desktop XFCE headless + fcitx5-unikey, không thuộc project
+  này) — giữ lại, user tự quyết.
 - **Windows**: Odin + SamFw stock rom + Samsung USB driver; có thể clone repo.
 - **GitHub**: `h3nr1-d14z/a70q-pmos`, branch `main` — mọi commit đã push; `artifacts/`
   chứa kernel blobs + boot images đã build (không phụ thuộc volume).
