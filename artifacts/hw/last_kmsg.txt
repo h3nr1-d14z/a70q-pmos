@@ -1,0 +1,626 @@
+42911} ** XBL(0) **
+{342911} 
+Format: Log Type - Time(microsec) - Message - Optional Info
+Log Type: B - Since Boot(Power On Reset),  D - Delta,  S - Statistic
+S - QC_IMAGE_VERSION_STRING=BOOT.XF.3.1-00270-SM6150LZB-1
+S - IMAGE_VARIANT_STRING=SDM6150LA
+S - OEM_IMAGE_VERSION_STRING=VPHLR214
+S - Boot Interface: UFS
+S - Secure Boot: On
+S - Boot Config @ 0x00786070 = 0x000000c9
+S - JTAG ID @ 0x00786130 = 0x100950e1
+S - OEM ID @ 0x00786138 = 0x00200000
+S - Feature Config Row 0 @ 0x007841a0 = 0x08d0200013808400
+S - Feature Config Row 1 @ 0x007841a8 = 0xe0140000000310a0
+S - Core 0 Frequency, 1516 MHz
+S - PBL Patch Ver: 2
+S - PBL freq: 600 MHZ
+D -      5633 - pbl_apps_init_timestamp
+D -     38151 - bootable_media_detect_timestamp
+D -       948 - bl_elf_metadata_loading_timestamp
+D -      9094 - bl_hash_seg_auth_timestamp
+D -      6078 - bl_elf_loadable_segment_loading_timestamp
+D -      5133 - bl_elf_segs_hash_verify_timestamp
+D -      6786 - bl_sec_hash_seg_auth_timestamp
+D -       822 - bl_sec_segs_hash_verify_timestamp
+D -        35 - pbl_populate_shared_data_and_exit_timestamp
+S -     72680 - PBL, End
+B -     93238 - SBL1, Start
+B -     97905 - SBL1 BUILD @ 10:23:21 on May  7 2024
+B -    100985 - usb: hs_phy_nondrive_start
+B -    101321 - usb: hs_phy_nondrive_finish
+B -    101351 - boot_flash_init, Start
+D -         0 - boot_flash_init, Delta
+B -    101382 - xblconfig_init, Start
+B -    175131 - UFS INQUIRY ID: SAMSUNG KM2V7001CM-B706 0002
+B -    182390 - UFS MD   : CE0219
+B -    182420 - UFS size : 128GB
+B -    182420 - UFS spec : 0210
+D -      5368 - Auth Metadata
+D -     93147 - xblconfig_init, Delta
+B -    194529 - boot_config_data_table_init, Start
+B -    194559 - Using default CDT
+D -        30 - boot_config_data_table_init, Delta - (0 Bytes)
+B -    194559 - CDT Version:3,Platform ID:34,Major ID:1,Minor ID:0,Subtype:0
+B -    196084 - pm_device_init, Start
+B -    201239 - PM: PM 0=0x8000028000000001:0x1000 
+B -    201269 - PM: PM 2=0x8000018000000020:0x800 
+B -    201300 - PM: HARD_RESET by PS_HOLD
+B -    277916 - PM: SET_VAL:Skip
+B -    278160 - PM: PSI: b0xf1_v0x49
+B -    279990 - PM: SMB1390 Optimization Settings
+B -    280142 - PM: Device Init # SPMI Transn: 4971
+D -     84058 - pm_device_init, Delta
+B -    280142 - pm_driver_init, Start
+B -    285846 - PM: Driver Init # SPMI Transn: 365
+D -      5673 - pm_driver_init, Delta
+B -    285846 - pm_driver_init, configuring PMIC to do a DVDD reset, Start
+D -      1799 - pm_driver_init, configuring PMIC to do a DVDD reset, Delta
+B -    287706 - PM: APSD re-run
+B -    291885 - PM: battery Id: 99379
+B -    292007 - PM: EntryVbat: 4357;
+B -    292220 - vsense_init, Start
+D -         0 - vsense_init, Delta
+B -    323330 - sbl1_ddr_set_params, Start
+B -    323513 - Pre_DDR_clock_init, Star
+{343216} Loading APDP Image
+{349133} Auth Metadata
+{349926} Segments hash check
+{349926} Image Loaded, Delta
+{350445} QB link : https://android.qb.sec.samsung.net/build/80252390
+{350445} DEBUG LEVEL : LOW
+{350445} PWR[released] INT[released] DN[released] UP[released]
+{350475} Current PON value 0x8000028000000001
+{350506} Current PON fault reason value 0x0000000000001000
+{350536} 
+	OFF : POFF_SEQ 
+	POFF : PS_HOLD 
+	ON : PON_SEQ 
+	WARM : 
+	PON : HARD_RESET[O] 
+{350658} ResetReason don't define case 0, RR.p will write NP
+{350658} Target was saved rr_data, Maybe entered upload before
+{350658} RR : KP
+{350811} UFS MD   : CE0219
+{350811} UFS size : 128GB
+{350811} UFS spec : 0210
+{350841} usb: UFS Serial
+{351726} sec_board_rev_smem_copy
+{351756} DDR vendor:Samsung@0x860051c0
+{352549} AdcReadSECBoardID() ADC Value: 355979
+{352580} HW REV:13
+{352641} PM: SMEM Chgr Info Write Success
+{352946} Loading OEM_MISC Image
+{352946} Image Loaded, Delta
+{352946} Loading QTI_MISC Image
+{352976} Image Loaded, Delta
+{357338} PM: PM Total Mem Allocated: 1801 
+{357338} Loading AOP Image
+{363377} Auth Metadata
+{370605} Segments hash check
+{370605} Image Loaded, Delta
+{370636} Loading QSEE Dev Config Image
+{376553} Auth Metadata
+{378291} Segments hash check
+{378291} Image Loaded, Delta
+{378291} Loading QSEE Image
+{387685} Auth Metadata
+{428342} Segments hash check
+{428342} Image Loaded, Delta
+{428525} Loading SEC Image
+{434381} Auth Metadata
+{434960} Segments hash check
+{434960} Image Loaded, Delta
+{434991} Loading QHEE Image
+{440969} Auth Metadata
+{453901} Segments hash check
+{453931} Image Loaded, Delta
+{453931} Loading STI Image
+{453962} Image Loaded, Delta
+{454114} Loading APPSBL Image
+{459879} Auth Metadata
+{484645} Segments hash check
+{484675} Image Loaded, Delta
+{490440} SBL1, End
+{490440} SBL1, Delta
+{490470} Flash Throughput, 106000 KB/s  (4949647 Bytes,  46532 us)
+{490470} DDR Frequency, 1353 MHz
+
+
+UEFI Start     [  663] SEC
+ASLR        : ON
+DEP         : ON (RTB)
+Timer Delta : +1 mS
+RAM Entry 0 : Base 0x0000000080000000  Size 0x0000000080000000
+RAM Entry 1 : Base 0x0000000100000000  Size 0x00000000FCB00000
+UART Buffer size set to 0x8000 
+Continue booting UEFI on Core 0
+UEFI Ver    : 5.0.240507.BOOT.XF.3.1-00270-SM6150LZB-1
+Build Info  : 64b May  7 2024 10:24:13
+Boot Device : UFS
+PROD Mode   : TRUE
+Retail      : TRUE
+SDC2 node not found in the IORT
+UFS INQUIRY ID: SAMSUNG KM2V7001CM-B706 0002
+HW Wdog Setting from PCD : Disabled
+PM0: 40, PM2: 39, 
+0, ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 99351 
+0, 0, QcomChargerDxe:: ChargerPlatform_Init Enabled WDOG.
+UsbConfigLibOpenProtocols: gPmicNpaClientSS2 cannot be created
+UsbConfigPortsQueryConnectionChange: UFP and Type-C
+UsbConfigPortsQueryConnectionChange: usbport->connectstate: ATT
+RidAdcDxe: Start...
+rid_adc_init
+RID_ADC, Init...
+Done to set pmic gpio status Success
+[vbat_sense low] Success pmic protocol: Success
+rid_adc value[0]: 0
+rid_adc value[1]: 0
+rid_adc value[2]: 0
+rid_adc value[3]: 0
+rid_adc value[4]: 0
+sum += 0
+sum += 0
+sum += 0
+min_idx: 0, min: 0, max_idx:4, max: 0, rid_adc: 0
+get_jig_type = 0
+charging_func_init
+charging_func_init : CONFIG_USE_PMIC_INNER_CHARGER
+charging_func_init : pmic rev=0x0 
+1, 1, rid_adc value has been detected: 0
+1, 1, 1, 1, 1, 1, 1, chg_get_charger_status : PortType(2), jig_type(0), cable_type(2), vbus_status(1)
+1, EFI_PmicSchgSetFunc: Func(0), Enable(0)
+1, EFI_PmicSchgSetFunc: Func(1), Enable(0)
+displaydriverlib_init ++: ndx=0
+displaydriverlib_init HW_REV : 0xD, ndx=0
+S6E3FC2_AMS670TA01_FHD_octa_init HW_REV = 13
+S6E3FC2_AMS670TA01_FHD_octa_init
+PBA_BOOTING_FHD_init
+displaydriverlib_init --: ndx=0
+displaydriverlib_init ++: ndx=1
+displaydriverlib_init HW_REV : 0xD, ndx=1
+PBA_BOOTING_FHD_init
+displaydriverlib_init --: ndx=1
+get_display_pmic_type
+samsung_panel_power_up (1) 
+display_panel_power_up_S6E3FC2_AMS670TA01 Not XBL_LOADER ++
+display_panel_power_up_S6E3FC2_AMS670TA01: POWER_PMIC_GPIO Enable Success!
+display_panel_power_up_S6E3FC2_AMS670TA01 --
+GetPanelXmlConfig ++ (18) 
+samsung_panel_select_xml_data ++
+samsung_check_support_panel panel_list_max : 2 ++ 
+display_panel_power_up_S6E3FC2_AMS670TA01 Not XBL_LOADER ++
+display_panel_power_up_S6E3FC2_AMS670TA01: POWER_PMIC_GPIO Enable Success!
+display_panel_power_up_S6E3FC2_AMS670TA01 --
+samsung_panel_reset enable : 1++
+samsung_panel_reset: Reset_N state : 0 , gpio_num : 91
+samsung_panel_reset: Reset_N state : 0 , gpio_num : 91
+samsung_panel_reset: Reset_N state : 1 , gpio_num : 91
+samsung_panel_reset enable : 1--
+Default prepare read function
+read_ddi_id ++: num_panel=0
+Sent max package command
+Sent max package command
+Sent max package command
+read_ddi_id[0]: id1: 0x90, id2: 0x10, id3: 0x41 type: 0x01 color: 0x00
+read_ddi_id --
+ddi_id: 0x901041
+samsung_check_support_panel: valid_bit_mask(000040) expect_data(000040) 
+samsung_check_support_panel: panel is matched : num(0)
+samsung_check_support_panel: lcd_id : 0x901041
+samsung_panel_reset enable : 0++
+samsung_panel_reset enable : 0--
+check_support_panel_S6E3FC2_AMS670TA01 panel is supported
+samsung_check_support_panel: found supported panel: 0
+samsung_check_support_panel -- 
+samsung_panel_select_xml_data: Selected - Panel ID : 34 
+samsung_panel_select_xml_data --
+DisplayDxe: Resolution 1080x2400 (1 intf)
+CcicDxe: Start...
+[CCIC] ccic_init
+i2c driver is not initialized
+GPIO I2C : NO ACK[CCIC] ccic_is_sm5713 : 0x00
+[CCIC] not SM5713 CCIC
+[CCIC] ccic not found!!
+ISENSE TOTAL TIME 3ms
+samsung_panel_reset enable : 1++
+samsung_panel_reset: Reset_N state : 0 , gpio_num : 91
+samsung_panel_reset: Reset_N state : 0 , gpio_num : 91
+samsung_panel_reset: Reset_N state : 1 , gpio_num : 91
+samsung_panel_reset enable : 1--
+samsung_send_self_mask ++ 
+samsung_send_self_mask No self mask function. 
+samsung_send_self_mask -- 
+update_cmdline_ddi_id: ndx=0, Append lcd_id : lcd_id=0x901041
+update_cmdline_ddi_id: ndx=1, Append lcd_id : lcd_id2=0x901041
+Wled Protocol EnableModulatorA failed
+Wled Protocol SetLedDutyCycle failed
+Wled Protocol ModulatorSrcSelect failed
+Wled Protocol EnableWled failed
+Wled Protocol EnableCurrentSink failed
+Disp init wait [ 2280] 
+-----------------------------
+Platform Init  [ 2280] BDS
+Var Store  : WARNING, not persistent
+UEFI Ver   : 5.0.240507.BOOT.XF.3.1-00270-SM6150LZB-1
+Platform           : IDP
+Subtype            : 0
+Boot Device        : UFS
+Chip Name          : SM6150
+Chip Ver           : 1.1
+-----------------------------
+UEFI Total : 1617 ms
+POST Time      [ 2280] OS Loader
+{ 2288476 }[ ABL ] Loader Build Info: May  7 2024 10:19:57
+{ 2288537 }[ ABL ] Model Name : SM-A705F 
+LoadSecureApps: TZApps region 0x4B00000@0x86D00000
+VB: RWDeviceState: Succeed using rpmb!
+{ 2508899 }[ ABL ] [FMM]QseecomStartApp (vk) call success status=0, vaultkeeperappid=2
+{ 2514969 }[ ABL ] [FMM]Rsp: ALLZERO
+{ 2514999 }[ ABL ] [FMM]GetFMMStatus Ret=(0xFBFB0000), Rsp status: 0
+{ 2515030 }[ ABL ] FMMLock is OFF
+rid_adc value has been detected: 0
+2, chg_get_charger_status : PortType(2), jig_type(0), cable_type(2), vbus_status(1)
+rid_adc value has been detected: 0
+dev_charging_init : cable_type(2), jig_type(0)
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+qc_fuel_gauge_read_vcell: Vbat(4366)
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+get_battery_temperature: Temp(30)
+rid_adc value has been detected: 0
+2, chg_get_charger_status : PortType(2), jig_type(0), cable_type(2), vbus_status(1)
+qc_init_charger: cable_type(2)
+2, EFI_PmicSchgSetFunc: Func(2), Enable(0)
+2, EFI_PmicSchgSetFunc: Func(4), Enable(0)
+2, qc_set_watchdog_timer: 1
+rid_adc value has been detected: 0
+2, chg_get_charger_status : PortType(2), jig_type(0), cable_type(2), vbus_status(1)
+{ 2517348 }[ ABL ] ChgGetChargerStatus: 2
+{ 2517378 }[ ABL ] CableCheckerInit: CableType is (2)
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+qc_fuel_gauge_read_vcell: Vbat(4366)
+{ 2518385 }[ ABL ] FgGetVoltage: 4366
+{ 2518415 }[ ABL ] FgGetVoltage: 4366 mV
+qc_fuel_gauge_read_soc: Doesn`t support SOC in bootloader
+{ 2518446 }[ ABL ] FgGetSoc: 0
+{ 2518446 }[ ABL ] FgGetSoc: 0
+[SAPA] EFI_PmicRTCGetAlarmValueRaw: err=0, temp=1580518864
+{ 2518598 }[ ABL ] [SAPA] RTC  =224293229
+{ 2518629 }[ ABL ] [SAPA] ALARM=1580518864
+{ 2518995 }[ ABL ] [SAPA] PARAM=0
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+qc_fuel_gauge_read_vcell: Vbat(4366)
+{ 2520215 }[ ABL ] FgGetVoltage: 4366
+rid_adc value has been detected: 0
+2, chg_get_charger_status : PortType(2), jig_type(0), cable_type(2), vbus_status(1)
+{ 2520306 }[ ABL ] ChgGetChargerStatus: 2
+rid_adc value has been detected: 0
+{ 2520337 }[ ABL ] MuicGetJigType: 0
+{ 2520367 }[ ABL ] CheckDeadBattery: rb=1, jig=0, ct=2, vcell=4366
+{ 2520398 }[ ABL ] skip check low power
+{ 2521923 }[ ABL ] 
+
+========================================
+{ 2521953 }[ ABL ] [0] 0 (0)
+{ 2521984 }[ ABL ] [1] 0 (0)
+{ 2521984 }[ ABL ] [2] 0 (0)
+{ 2522014 }[ ABL ] [3] 0 (0)
+{ 2522014 }[ ABL ] [4] 0 (0)
+{ 2522045 }[ ABL ] ========================================
+
+{ 2522472 }[ ABL ] [KEY] PWD(0x0) INT(0x0) DN(0x0) UP(0x0) :: 0x0
+{ 2523936 }[ ABL ] BootReason: 0
+{ 2524088 }[ ABL ] Unknown Param.bootingNow : 1
+{ 2628490 }[ ABL ] BOTA : 0x0, 19
+{ 2660942 }[ ABL ] Load bksecapp call success status=0, BKSecAppId=3
+{ 2662131 }[ ABL ] [EMC] f: 0x3, 0x2
+{ 2662162 }[ ABL ] [EMC] F: U
+{ 2669543 }[ ABL ] [EMC]em_cmd_print_command : [CMD] : [EM_CMD_INIT]
+{ 2669665 }[ ABL ] [EMC]bootloader_key_first_do_step : init state is [COMPLETED], pass
+{ 2669787 }[ ABL ] [EMC]BLInitToken: No need to write Core data(0x0000000000000000)
+{ 2669817 }[ ABL ] [EMC]BLInitToken: No need to write ESI data(0x0000000000000000)
+{ 2669848 }[ ABL ] [EMC]BLInitToken: BLInitToken ret = 0x00000000
+{ 2670183 }[ ABL ] [EMC]em_token_get_issuer_info : token is all zero
+{ 2670275 }[ ABL ] [InitSecureParam]
+{ 2670519 }[ ABL ] [KnoxCustom] knoxcustom_value : FFFFFFFF 
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+qc_fuel_gauge_read_vcell: Vbat(4365)
+{ 2671434 }[ ABL ] FgGetVoltage: 4365
+rid_adc value has been detected: 0
+2, chg_get_charger_status : PortType(2), jig_type(0), cable_type(2), vbus_status(1)
+{ 2671739 }[ ABL ] ChgGetChargerStatus: 2
+rid_adc value has been detected: 0
+{ 2671769 }[ ABL ] MuicGetJigType: 0
+{ 2671769 }[ ABL ] LPMModeChecker: cable_status = 2
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+qc_fuel_gauge_read_vcell: Vbat(4365)
+{ 2672806 }[ ABL ] FgGetVoltage: 4365
+{ 2672806 }[ ABL ] PonReason.KPDPWR = 0
+{ 2672837 }[ ABL ] PonReason.HARD_RESET = 1
+{ 2672867 }[ ABL ] cable_status = 2
+{ 2672867 }[ ABL ] BootMode = 0
+{ 2672898 }[ ABL ] jig_status = 0
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+get_battery_temperature: Temp(30)
+{ 2673904 }[ ABL ] GetBattTemp: 30
+{ 2673935 }[ ABL ] Temperature of target is good
+AST_POWERON
+{ 2673965 }[ ABL ] ==== GlibDrawBootImage Start(2674) ==== 
+{ 2674026 }[ ABL ] clear 1080,2400 
+{ 2688300 }[ ABL ] GlibDrawBootImage : IMAGE_BLACK|IMAGE_NETWORK_DEFAULT 
+{ 2702239 }[ ABL ] ==== GlibDrawBootImage Finish(2703) ====
+{ 2702300 }[ ABL ] [VIB] VibStart: 100
+vib_init REV : 13, TYPE: 0
+vib_init A70,M41,M51
+a70_vib_init
+[VIB] power control init
+[VIB] PMIC Haptic protocol set vmax failed! 7
+vib_onoff: 1
+a70_vib_onoff: 1
+{ 2702422 }[ ABL ] [2703] +[VIB] Timer Start
+rid_adc value has been detected: 0
+2, chg_get_charger_status : PortType(2), jig_type(0), cable_type(2), vbus_status(1)
+{ 2702544 }[ ABL ] ChgGetChargerStatus: 2
+2, PmicDxe:: PmicQg_ReadBattTemp: BATT_Temp = 30 
+qc_fuel_gauge_read_vcell: Vbat(4365)
+{ 2703428 }[ ABL ] FgGetVoltage: 4365
+rid_adc value has been detected: 0
+{ 2703459 }[ ABL ] MuicGetJigType: 0
+qc_fuel_gauge_read_soc: Doesn`t support SOC in bootloader
+{ 2703489 }[ ABL ] FgGetSoc: 0
+{ 2703520 }[ ABL ] CheckLowBattery : jig=0, vcell=4365, soc=0
+{ 2703520 }[ ABL ] skip check low battery
+{ 2704648 }[ ABL ] Booting Into Mission Mode
+{ 2704679 }[ ABL ] QseecomStartApp (DEFAULT) Please ignore upper error msg
+{ 2704740 }[ ABL ] Total DDR Size: 0x000000017CB00000 
+{ 2704770 }[ ABL ] GetVmData: making ScmCall to get HypInfo
+{ 2704923 }[ ABL ] GetVmData: No Vm data present! Status = (0x3)
+{ 2704953 }[ ABL ] VM Hyp calls not present
+{ 2705167 }[ ABL ] Load bksecapp call success status=0, BKSecAppId=3
+{ 2705197 }[ ABL ] InitAuthInfoTables Start
+{ 2712792 }[ ABL ] IsUnlocked : (1)
+{ 2713066 }[ ABL ] [FRP]challenge_size is 100, 256
+{ 2713280 }[ ABL ] [OEM]Oem unlock value is 1
+{ 2713310 }[ ABL ] [FRP][OEM] init succeed!
+{ 2713371 }[ ABL ] Failed.  Invalid Magic
+{ 2713371 }[ ABL ] init cc mode flag 0xFFFFFFFE
+{ 2713402 }[ ABL ] [MDM] mdm_value : 0 
+{ 2713829 }[ ABL ] GetDdiBinaryTypeInt: will return 0x33F
+{ 2713859 }[ ABL ] [AFW] afw_value  : 0
+{ 2769888 }[ ABL ] [KG]QseecomStartApp (vk) call success status=0, VKAppId=4
+{ 2774737 }[ ABL ] [KG]QseecomShutdownApp (vk) shutdown success status=0, VKAppId=0
+{ 2774768 }[ ABL ] [KG]KGstatus = ALLZERO(CBCBCB00), Rsp: 0
+{ 2775347 }[ ABL ] Will return ImageStatus 
+{ 2775378 }[ ABL ] 0[0x1]{ 2775408 }[ ABL ] 1[0x1]{ 2775408 }[ ABL ] 2[0x2]{ 2775439 }[ ABL ] 3[0x2]{ 2775439 }[ ABL ] 4[0x0]{ 2775469 }[ ABL ] 5[0x2]{ 2775469 }[ ABL ] 6[0x2]{ 2775500 }[ ABL ] 7[0x2]{ 2775500 }[ ABL ] 8[0x2]{ 2775500 }[ ABL ] 9[0x0]{ 2775530 }[ ABL ] 10[0x1]{ 2775530 }[ ABL ] 11[0x0]{ 2775561 }[ ABL ] 
+ to DevAuth 
+{ 2775927 }[ ABL ] Booting Into Mission Mode
+{ 2775957 }[ ABL ] IsUnlocked : (1)
+{ 2776049 }[ ABL ] UpdateRollbackSyscall: Older TZ, skipping updateavb_slot_verify.c:766: DEBUG: Loading vbmeta struct from partition 'vbmeta'.
+{ 2777452 }[ ABL ] Load Image vbmeta total time: 1 ms 
+{ 2777482 }[ ABL ] avb_slot_verify.c{ 2777513 }[ ABL ] :{ 2777513 }[ ABL ] 828{ 2777543 }[ ABL ] : ERROR: { 2777543 }[ ABL ] vbmeta{ 2777574 }[ ABL ] : Error verifying vbmeta image: { 2777574 }[ ABL ] OK_NOT_SIGNED{ 2777604 }[ ABL ] 
+avb_slot_verify.c:1022: DEBUG: vbmeta: VERIFICATION_DISABLED bit is set.
+avb_slot_verify.c:571: DEBUG: boot: Loading entire partition.
+{ 2925163 }[ ABL ] [2926] -[VIB] Timer Stop
+vib_onoff: 0
+a70_vib_onoff: 0
+{ 2925316 }[ ABL ] Load Image boot total time: 130 ms 
+avb_slot_verify.c:571: DEBUG: abl: Loading entire partition.
+{ 2936357 }[ ABL ] Load Image abl total time: 9 ms 
+avb_slot_verify.c:571: DEBUG: xbl: Loading entire partition.
+{ 2946513 }[ ABL ] Load Image xbl total time: 8 ms 
+avb_slot_verify.c:571: DEBUG: tz: Loading entire partition.
+{ 2962465 }[ ABL ] Load Image tz total time: 14 ms 
+avb_slot_verify.c:571: DEBUG: hyp: Loading entire partition.
+{ 2967345 }[ ABL ] Load Image hyp total time: 4 ms 
+avb_slot_verify.c:571: DEBUG: dtbo: Loading entire partition.
+{ 2991043 }[ ABL ] Load Image dtbo total time: 21 ms 
+{ 2991623 }[ ABL ] State: Unlocked, AvbSlotVerify returned ERROR_VERIFICATION, continue boot
+{ 2991653 }[ ABL ] Requested Partition: boot
+{ 2991684 }[ ABL ] Requested Partition: abl
+{ 2991684 }[ ABL ] Requested Partition: xbl
+{ 2991714 }[ ABL ] Requested Partition: tz
+{ 2991745 }[ ABL ] Requested Partition: hyp
+{ 2991745 }[ ABL ] Requested Partition: dtbo
+{ 2991775 }[ ABL ] Total loaded partition 6
+{ 2991806 }[ ABL ] DstLen 4296, SrcLen 31
+{ 2991836 }[ ABL ] AVB CMD LINE [ androidboot.verifiedbootstate=]
+{ 2991867 }[ ABL ] DstLen 4265, SrcLen 6
+{ 2991867 }[ ABL ] AVB CMD LINE [orange]
+{ 2991897 }[ ABL ] DstLen 4259, SrcLen 24
+{ 2991897 }[ ABL ] AVB CMD LINE [ androidboot.keymaster=1]
+{ 2991928 }[ ABL ] DstLen 4235, SrcLen 1
+{ 2991928 }[ ABL ] AVB CMD LINE [ ]
+{ 2991958 }[ ABL ] GetUnlockCount : (1)
+{ 2991989 }[ ABL ] GetUnlockCount : (1)
+{ 2991989 }[ ABL ] ulcnt 1 -> str 1 
+{ 2992019 }[ ABL ] DstLen 4234, SrcLen 19
+{ 2992019 }[ ABL ] AVB CMD LINE [ androidboot.ulcnt=]
+{ 2992050 }[ ABL ] DstLen 4215, SrcLen 2
+{ 2992050 }[ ABL ] AVB CMD LINE [1 ]
+{ 2992080 }[ ABL ] DstLen 4213, SrcLen 50
+{ 2992080 }[ ABL ] AVB CMD LINE [root=PARTUUID=97d7b011-54da-4835-b3c4-917ad6e73d74]
+{ 2994856 }[ ABL ] Keymaster: Get date support error, status: 0, response status: -40
+{ 2994886 }[ ABL ] Date in patch level not supported in keymaster
+{ 3000681 }[ ABL ] Set Vbh Error, Status: Success, response status: -40
+{ 3000712 }[ ABL ] VBH not supported in keymaster
+{ 3000742 }[ ABL ] SetVbmetaDigest:
+{ 3001474 }[ ABL ] IcccSetVerifiedBootHash:
+{ 3002145 }[ ABL ] iccc_write_bl_data:
+{ 3002176 }[ ABL ] [ConvertWBReasonToChar]: 0x30C -> '2' 
+{ 3002908 }[ ABL ] avb_sha256_update: HashUpdate failed
+{ 3002938 }[ ABL ] IcccSetRotAndBootState:
+{ 3003609 }[ ABL ] IcccSetTrustedBootState:
+{ 3004311 }[ ABL ] VB2: Authenticate complete! boot state is: orange
+{ 3004311 }[ ABL ] GetUnlockCount : (1)
+{ 3004341 }[ ABL ] VB2: The device unlocked 1 times
+{ 3004372 }[ ABL ] VB2: boot state: orange(1)
+{ 3004890 }[ ABL ] Not Using Signer
+{ 3004890 }[ ABL ] The image is not support SignerV2
+{ 3004921 }[ ABL ] ICD: SamsungVerifyOnBoot is failed(setOEMFlags) 
+{ 3005134 }[ ABL ] will update ImageStatus 
+{ 3005165 }[ ABL ] 0[0x1]{ 3005165 }[ ABL ] 1[0x1]{ 3005195 }[ ABL ] 2[0x2]{ 3005195 }[ ABL ] 3[0x2]{ 3005226 }[ ABL ] 4[0x0]{ 3005226 }[ ABL ] 5[0x2]{ 3005256 }[ ABL ] 6[0x2]{ 3005256 }[ ABL ] 7[0x2]{ 3005287 }[ ABL ] 8[0x2]{ 3005287 }[ ABL ] 9[0x0]{ 3005287 }[ ABL ] 10[0x1]{ 3005317 }[ ABL ] 11[0x0]{ 3005317 }[ ABL ]  
+ to storage
+{ 3006141 }[ ABL ] [Sec_Lib]ddi : saved
+{ 3006202 }[ ABL ] (Booting) AUTHENTICATE fail but allow Vbmeta binary: vbmeta
+{ 3006232 }[ ABL ] [WB] KNOX warranty void
+{ 3010258 }[ ABL ] GlibDisplayMessage Set Warranty Bit : Vbmeta CurrentHeight = 0
+{ 3010289 }[ ABL ] GlibDisplayMessageInternal H=1080, V=2400
+{ 3011112 }[ ABL ] [WB] SetWbHistory reason = 0xE03 
+{ 3011143 }[ ABL ] [WB] Already SET 0x30C 
+{ 3011143 }[ ABL ]  0 { 3011173 }[ ABL ]  0 { 3011173 }[ ABL ]  0 { 3011204 }[ ABL ]  0 { 3011204 }[ ABL ]  0 { 3011234 }[ ABL ]  0 { 3011234 }[ ABL ]  0 { 3011265 }[ ABL ]  0 { 3011265 }[ ABL ]  0 { 3011265 }[ ABL ]  0 { 3011295 }[ ABL ]  0 { 3011295 }[ ABL ]  0 { 3011326 }[ ABL ]  0 { 3011326 }[ ABL ]  0 { 3011356 }[ ABL ]  0 { 3011356 }[ ABL ]  0 { 3011387 }[ ABL ]  |{ 3011387 }[ ABL ] .{ 3011387 }[ ABL ] .{ 3011417 }[ ABL ] .{ 3011417 }[ ABL ] .{ 3011448 }[ ABL ] .{ 3011448 }[ ABL ] .{ 3011478 }[ ABL ] .{ 3011478 }[ ABL ] .{ 3011478 }[ ABL ] .{ 3011509 }[ ABL ] .{ 3011509 }[ ABL ] .{ 3011539 }[ ABL ] .{ 3011539 }[ ABL ] .{ 3011539 }[ ABL ] .{ 3011570 }[ ABL ] .{ 3011570 }[ ABL ] .{ 3011600 }[ ABL ] |
+{ 3011600 }[ ABL ] 43 { 3011631 }[ ABL ] 55 { 3011631 }[ ABL ] 53 { 3011631 }[ ABL ] 54 { 3011661 }[ ABL ] 4F { 3011661 }[ ABL ] 4D { 3011692 }[ ABL ]  0 { 3011692 }[ ABL ]  0 { 3011722 }[ ABL ]  0 { 3011722 }[ ABL ]  0 { 3011753 }[ ABL ]  0 { 3011753 }[ ABL ]  0 { 3011753 }[ ABL ]  0 { 3011783 }[ ABL ]  0 { 3011783 }[ ABL ]  0 { 3011814 }[ ABL ]  0 { 3011814 }[ ABL ]  |{ 3011844 }[ ABL ] C{ 3011844 }[ ABL ] U{ 3011844 }[ ABL ] S{ 3011875 }[ ABL ] T{ 3011875 }[ ABL ] O{ 3011905 }[ ABL ] M{ 3011905 }[ ABL ] .{ 3011936 }[ ABL ] .{ 3011936 }[ ABL ] .{ 3011936 }[ ABL ] .{ 3011966 }[ ABL ] .{ 3011966 }[ ABL ] .{ 3011997 }[ ABL ] .{ 3011997 }[ ABL ] .{ 3011997 }[ ABL ] .{ 3012027 }[ ABL ] .{ 3012027 }[ ABL ] |
+{ 3012058 }[ ABL ]  0 { 3012058 }[ ABL ]  0 { 3012088 }[ ABL ]  0 { 3012088 }[ ABL ]  0 { 3012088 }[ ABL ]  0 { 3012119 }[ ABL ]  0 { 3012119 }[ ABL ]  0 { 3012149 }[ ABL ]  0 { 3012149 }[ ABL ]  0 { 3012180 }[ ABL ]  0 { 3012180 }[ ABL ]  0 { 3012210 }[ ABL ]  0 { 3012210 }[ ABL ]  0 { 3012210 }[ ABL ]  0 { 3012241 }[ ABL ]  0 { 3012241 }[ ABL ]  0 { 3012271 }[ ABL ]  |{ 3012271 }[ ABL ] .{ 3012302 }[ ABL ] .{ 3012302 }[ ABL ] .{ 3012302 }[ ABL ] .{ 3012332 }[ ABL ] .{ 3012332 }[ ABL ] .{ 3012363 }[ ABL ] .{ 3012363 }[ ABL ] .{ 3012363 }[ ABL ] .{ 3012393 }[ ABL ] .{ 3012393 }[ ABL ] .{ 3012424 }[ ABL ] .{ 3012424 }[ ABL ] .{ 3012454 }[ ABL ] .{ 3012454 }[ ABL ] .{ 3012454 }[ ABL ] .{ 3012485 }[ ABL ] |
+{ 3012485 }[ ABL ]  0 { 3012515 }[ ABL ]  0 { 3012515 }[ ABL ]  0 { 3012515 }[ ABL ]  0 { 3012546 }[ ABL ]  0 { 3012546 }[ ABL ]  0 { 3012576 }[ ABL ]  0 { 3012576 }[ ABL ]  0 { 3012607 }[ ABL ]  0 { 3012607 }[ ABL ]  0 { 3012637 }[ ABL ]  0 { 3012637 }[ ABL ]  0 { 3012637 }[ ABL ]  0 { 3012668 }[ ABL ]  0 { 3012668 }[ ABL ]  0 { 3012698 }[ ABL ]  0 { 3012698 }[ ABL ]  |{ 3012729 }[ ABL ] .{ 3012729 }[ ABL ] .{ 3012729 }[ ABL ] .{ 3012759 }[ ABL ] .{ 3012759 }[ ABL ] .{ 3012790 }[ ABL ] .{ 3012790 }[ ABL ] .{ 3012790 }[ ABL ] .{ 3012820 }[ ABL ] .{ 3012820 }[ ABL ] .{ 3012851 }[ ABL ] .{ 3012851 }[ ABL ] .{ 3012881 }[ ABL ] .{ 3012881 }[ ABL ] .{ 3012881 }[ ABL ] .{ 3012912 }[ ABL ] .{ 3012912 }[ ABL ] |
+{ 3012942 }[ ABL ]  0 { 3012942 }[ ABL ]  0 { 3012973 }[ ABL ]  0 { 3012973 }[ ABL ]  0 { 3012973 }[ ABL ]  0 { 3013003 }[ ABL ]  0 { 3013003 }[ ABL ]  0 { 3013034 }[ ABL ]  0 { 3013034 }[ ABL ]  0 { 3013064 }[ ABL ]  0 { 3013064 }[ ABL ]  0 { 3013064 }[ ABL ]  0 { 3013095 }[ ABL ]  0 { 3013095 }[ ABL ]  0 { 3013125 }[ ABL ]  0 { 3013125 }[ ABL ]  0 { 3013156 }[ ABL ]  |{ 3013156 }[ ABL ] .{ 3013156 }[ ABL ] .{ 3013186 }[ ABL ] .{ 3013186 }[ ABL ] .{ 3013217 }[ ABL ] .{ 3013217 }[ ABL ] .{ 3013247 }[ ABL ] .{ 3013247 }[ ABL ] .{ 3013247 }[ ABL ] .{ 3013278 }[ ABL ] .{ 3013278 }[ ABL ] .{ 3013308 }[ ABL ] .{ 3013308 }[ ABL ] .{ 3013308 }[ ABL ] .{ 3013339 }[ ABL ] .{ 3013339 }[ ABL ] .{ 3013369 }[ ABL ] |
+{ 3013369 }[ ABL ]  0 { 3013400 }[ ABL ]  0 { 3013400 }[ ABL ]  0 { 3013400 }[ ABL ]  0 { 3013430 }[ ABL ]  0 { 3013430 }[ ABL ]  0 { 3013461 }[ ABL ]  0 { 3013461 }[ ABL ]  0 { 3013491 }[ ABL ]  0 { 3013491 }[ ABL ]  0 { 3013491 }[ ABL ]  0 { 3013522 }[ ABL ]  0 { 3013522 }[ ABL ]  0 { 3013552 }[ ABL ]  0 { 3013552 }[ ABL ]  0 { 3013583 }[ ABL ]  0 { 3013583 }[ ABL ]  |{ 3013613 }[ ABL ] .{ 3013613 }[ ABL ] .{ 3013613 }[ ABL ] .{ 3013644 }[ ABL ] .{ 3013644 }[ ABL ] .{ 3013674 }[ ABL ] .{ 3013674 }[ ABL ] .{ 3013674 }[ ABL ] .{ 3013705 }[ ABL ] .{ 3013705 }[ ABL ] .{ 3013735 }[ ABL ] .{ 3013735 }[ ABL ] .{ 3013735 }[ ABL ] .{ 3013766 }[ ABL ] .{ 3013766 }[ ABL ] .{ 3013796 }[ ABL ] .{ 3013796 }[ ABL ] |
+{ 3013827 }[ ABL ]  0 { 3013827 }[ ABL ]  0 { 3013827 }[ ABL ]  0 { 3013857 }[ ABL ]  0 { 3013857 }[ ABL ]  0 { 3013888 }[ ABL ]  0 { 3013888 }[ ABL ]  0 { 3013918 }[ ABL ]  0 { 3013918 }[ ABL ]  0 { 3013949 }[ ABL ]  0 { 3013949 }[ ABL ]  0 { 3013949 }[ ABL ]  0 { 3013979 }[ ABL ]  0 { 3013979 }[ ABL ]  0 { 3014010 }[ ABL ]  0 { 3014010 }[ ABL ]  0 { 3014040 }[ ABL ]  |{ 3014040 }[ ABL ] .{ 3014040 }[ ABL ] .{ 3014071 }[ ABL ] .{ 3014071 }[ ABL ] .{ 3014101 }[ ABL ] .{ 3014101 }[ ABL ] .{ 3014101 }[ ABL ] .{ 3014132 }[ ABL ] .{ 3014132 }[ ABL ] .{ 3014162 }[ ABL ] .{ 3014162 }[ ABL ] .{ 3014193 }[ ABL ] .{ 3014193 }[ ABL ] .{ 3014193 }[ ABL ] .{ 3014223 }[ ABL ] .{ 3014223 }[ ABL ] .{ 3014254 }[ ABL ] |
+{ 3014254 }[ ABL ]  0 { 3014254 }[ ABL ]  0 { 3014284 }[ ABL ]  0 { 3014284 }[ ABL ]  0 { 3014315 }[ ABL ]  0 { 3014315 }[ ABL ]  0 { 3014345 }[ ABL ]  0 { 3014345 }[ ABL ]  0 { 3014376 }[ ABL ]  0 { 3014376 }[ ABL ]  0 { 3014376 }[ ABL ]  0 { 3014406 }[ ABL ]  0 { 3014406 }[ ABL ]  0 { 3014437 }[ ABL ]  0 { 3014437 }[ ABL ]  0 { 3014467 }[ ABL ]  0 { 3014467 }[ ABL ]  |{ 3014467 }[ ABL ] .{ 3014498 }[ ABL ] .{ 3014498 }[ ABL ] .{ 3014528 }[ ABL ] .{ 3014528 }[ ABL ] .{ 3014528 }[ ABL ] .{ 3014559 }[ ABL ] .{ 3014559 }[ ABL ] .{ 3014589 }[ ABL ] .{ 3014589 }[ ABL ] .{ 3014620 }[ ABL ] .{ 3014620 }[ ABL ] .{ 3014620 }[ ABL ] .{ 3014650 }[ ABL ] .{ 3014650 }[ ABL ] .{ 3014681 }[ ABL ] .{ 3014681 }[ ABL ] |
+{ 3014681 }[ ABL ]  0 { 3014711 }[ ABL ]  0 { 3014711 }[ ABL ]  0 { 3014742 }[ ABL ]  0 { 3014742 }[ ABL ]  0 { 3014772 }[ ABL ]  0 { 3014772 }[ ABL ]  0 { 3014803 }[ ABL ]  0 { 3014803 }[ ABL ]  0 { 3014803 }[ ABL ]  0 { 3014833 }[ ABL ]  0 { 3014833 }[ ABL ]  0 { 3014864 }[ ABL ]  0 { 3014864 }[ ABL ]  0 { 3014894 }[ ABL ]  0 { 3014894 }[ ABL ]  0 { 3014894 }[ ABL ]  |{ 3014925 }[ ABL ] .{ 3014925 }[ ABL ] .{ 3014955 }[ ABL ] .{ 3014955 }[ ABL ] .{ 3014986 }[ ABL ] .{ 3014986 }[ ABL ] .{ 3014986 }[ ABL ] .{ 3015016 }[ ABL ] .{ 3015016 }[ ABL ] .{ 3015047 }[ ABL ] .{ 3015047 }[ ABL ] .{ 3015047 }[ ABL ] .{ 3015077 }[ ABL ] .{ 3015077 }[ ABL ] .{ 3015108 }[ ABL ] .{ 3015108 }[ ABL ] .{ 3015108 }[ ABL ] |
+{ 3015138 }[ ABL ]  0 { 3015138 }[ ABL ]  0 { 3015169 }[ ABL ]  0 { 3015169 }[ ABL ]  0 { 3015199 }[ ABL ]  0 { 3015199 }[ ABL ]  0 { 3015230 }[ ABL ]  0 { 3015230 }[ ABL ]  0 { 3015230 }[ ABL ]  0 { 3015260 }[ ABL ]  0 { 3015260 }[ ABL ]  0 { 3015291 }[ ABL ]  0 { 3015291 }[ ABL ]  0 { 3015321 }[ ABL ]  0 { 3015321 }[ ABL ]  0 { 3015321 }[ ABL ]  0 { 3015352 }[ ABL ]  |{ 3015352 }[ ABL ] .{ 3015382 }[ ABL ] .{ 3015382 }[ ABL ] .{ 3015413 }[ ABL ] .{ 3015413 }[ ABL ] .{ 3015413 }[ ABL ] .{ 3015443 }[ ABL ] .{ 3015443 }[ ABL ] .{ 3015474 }[ ABL ] .{ 3015474 }[ ABL ] .{ 3015474 }[ ABL ] .{ 3015504 }[ ABL ] .{ 3015504 }[ ABL ] .{ 3015535 }[ ABL ] .{ 3015535 }[ ABL ] .{ 3015565 }[ ABL ] .{ 3015565 }[ ABL ] |
+{ 3015565 }[ ABL ]  0 { 3015596 }[ ABL ]  0 { 3015596 }[ ABL ]  0 { 3015626 }[ ABL ]  0 { 3015626 }[ ABL ]  0 { 3015657 }[ ABL ]  0 { 3015657 }[ ABL ]  0 { 3015657 }[ ABL ]  0 { 3015687 }[ ABL ]  0 { 3015687 }[ ABL ]  0 { 3015718 }[ ABL ]  0 { 3015718 }[ ABL ]  0 { 3015748 }[ ABL ]  0 { 3015748 }[ ABL ]  0 { 3015748 }[ ABL ]  0 { 3015779 }[ ABL ]  0 { 3015779 }[ ABL ]  |{ 3015809 }[ ABL ] .{ 3015809 }[ ABL ] .{ 3015840 }[ ABL ] .{ 3015840 }[ ABL ] .{ 3015840 }[ ABL ] .{ 3015870 }[ ABL ] .{ 3015870 }[ ABL ] .{ 3015901 }[ ABL ] .{ 3015901 }[ ABL ] .{ 3015901 }[ ABL ] .{ 3015931 }[ ABL ] .{ 3015931 }[ ABL ] .{ 3015962 }[ ABL ] .{ 3015962 }[ ABL ] .{ 3015992 }[ ABL ] .{ 3015992 }[ ABL ] .{ 3015992 }[ ABL ] |
+{ 3016023 }[ ABL ]  0 { 3016023 }[ ABL ]  0 { 3016053 }[ ABL ]  0 { 3016053 }[ ABL ]  0 { 3016084 }[ ABL ]  0 { 3016084 }[ ABL ]  0 { 3016084 }[ ABL ]  0 { 3016114 }[ ABL ]  0 { 3016114 }[ ABL ]  0 { 3016145 }[ ABL ]  0 { 3016145 }[ ABL ]  0 { 3016175 }[ ABL ]  0 { 3016175 }[ ABL ]  0 { 3016175 }[ ABL ]  0 { 3016206 }[ ABL ]  0 { 3016206 }[ ABL ]  0 { 3016236 }[ ABL ]  |{ 3016236 }[ ABL ] .{ 3016267 }[ ABL ] .{ 3016267 }[ ABL ] .{ 3016267 }[ ABL ] .{ 3016297 }[ ABL ] .{ 3016297 }[ ABL ] .{ 3016328 }[ ABL ] .{ 3016328 }[ ABL ] .{ 3016328 }[ ABL ] .{ 3016358 }[ ABL ] .{ 3016358 }[ ABL ] .{ 3016389 }[ ABL ] .{ 3016389 }[ ABL ] .{ 3016419 }[ ABL ] .{ 3016419 }[ ABL ] .{ 3016419 }[ ABL ] .{ 3016450 }[ ABL ] |
+{ 3016450 }[ ABL ]  0 { 3016480 }[ ABL ]  0 { 3016480 }[ ABL ]  0 { 3016511 }[ ABL ]  0 { 3016511 }[ ABL ]  0 { 3016511 }[ ABL ]  0 { 3016541 }[ ABL ]  0 { 3016541 }[ ABL ]  0 { 3016572 }[ ABL ]  0 { 3016572 }[ ABL ]  0 { 3016602 }[ ABL ]  0 { 3016602 }[ ABL ]  0 { 3016602 }[ ABL ]  0 { 3016633 }[ ABL ]  0 { 3016633 }[ ABL ]  0 { 3016663 }[ ABL ]  0 { 3016663 }[ ABL ]  |{ 3016694 }[ ABL ] .{ 3016694 }[ ABL ] .{ 3016694 }[ ABL ] .{ 3016724 }[ ABL ] .{ 3016724 }[ ABL ] .{ 3016755 }[ ABL ] .{ 3016755 }[ ABL ] .{ 3016755 }[ ABL ] .{ 3016785 }[ ABL ] .{ 3016785 }[ ABL ] .{ 3016816 }[ ABL ] .{ 3016816 }[ ABL ] .{ 3016846 }[ ABL ] .{ 3016846 }[ ABL ] .{ 3016846 }[ ABL ] .{ 3016877 }[ ABL ] .{ 3016877 }[ ABL ] |
+{ 3016907 }[ ABL ]  0 { 3016907 }[ ABL ]  0 { 3016938 }[ ABL ]  0 { 3016938 }[ ABL ]  0 { 3016938 }[ ABL ]  0 { 3016968 }[ ABL ]  0 { 3016968 }[ ABL ]  0 { 3016999 }[ ABL ]  0 { 3016999 }[ ABL ]  0 { 3017029 }[ ABL ]  0 { 3017029 }[ ABL ]  0 { 3017029 }[ ABL ]  0 { 3017090 }[ ABL ]  0 { 3017121 }[ ABL ]  0 { 3017121 }[ ABL ]  0 { 3017151 }[ ABL ]  0 { 3017151 }[ ABL ]  |{ 3017182 }[ ABL ] .{ 3017182 }[ ABL ] .{ 3017212 }[ ABL ] .{ 3017212 }[ ABL ] .{ 3017212 }[ ABL ] .{ 3017243 }[ ABL ] .{ 3017243 }[ ABL ] .{ 3017273 }[ ABL ] .{ 3017273 }[ ABL ] .{ 3017273 }[ ABL ] .{ 3017304 }[ ABL ] .{ 3017304 }[ ABL ] .{ 3017334 }[ ABL ] .{ 3017334 }[ ABL ] .{ 3017365 }[ ABL ] .{ 3017365 }[ ABL ] .{ 3017365 }[ ABL ] |
+{ 3017395 }[ ABL ]  0 { 3017395 }[ ABL ]  0 { 3017426 }[ ABL ]  0 { 3017426 }[ ABL ]  0 { 3017456 }[ ABL ]  0 { 3017456 }[ ABL ]  0 { 3017456 }[ ABL ]  0 { 3017487 }[ ABL ]  0 { 3017487 }[ ABL ]  0 { 3017517 }[ ABL ]  0 { 3017517 }[ ABL ]  0 { 3017548 }[ ABL ]  0 { 3017548 }[ ABL ]  0 { 3017548 }[ ABL ]  0 { 3017578 }[ ABL ]  0 { 3017578 }[ ABL ]  0 { 3017609 }[ ABL ]  |{ 3017609 }[ ABL ] .{ 3017639 }[ ABL ] .{ 3017639 }[ ABL ] .{ 3017639 }[ ABL ] .{ 3017670 }[ ABL ] .{ 3017670 }[ ABL ] .{ 3017700 }[ ABL ] .{ 3017700 }[ ABL ] .{ 3017700 }[ ABL ] .{ 3017731 }[ ABL ] .{ 3017731 }[ ABL ] .{ 3017761 }[ ABL ] .{ 3017761 }[ ABL ] .{ 3017792 }[ ABL ] .{ 3017792 }[ ABL ] .{ 3017792 }[ ABL ] .{ 3017822 }[ ABL ] |
+{ 3017822 }[ ABL ]  0 { 3017853 }[ ABL ]  0 { 3017853 }[ ABL ]  0 { 3017883 }[ ABL ]  0 { 3017883 }[ ABL ]  0 { 3017883 }[ ABL ]  0 { 3017914 }[ ABL ]  0 { 3017914 }[ ABL ]  0 { 3017944 }[ ABL ]  0 { 3017944 }[ ABL ]  0 { 3017975 }[ ABL ]  0 { 3017975 }[ ABL ]  0 { 3017975 }[ ABL ]  0 { 3018005 }[ ABL ]  0 { 3018005 }[ ABL ]  0 { 3018036 }[ ABL ]  0 { 3018036 }[ ABL ]  |{ 3018066 }[ ABL ] .{ 3018066 }[ ABL ] .{ 3018066 }[ ABL ] .{ 3018097 }[ ABL ] .{ 3018097 }[ ABL ] .{ 3018127 }[ ABL ] .{ 3018127 }[ ABL ] .{ 3018158 }[ ABL ] .{ 3018158 }[ ABL ] .{ 3018158 }[ ABL ] .{ 3018188 }[ ABL ] .{ 3018188 }[ ABL ] .{ 3018219 }[ ABL ] .{ 3018219 }[ ABL ] .{ 3018219 }[ ABL ] .{ 3018249 }[ ABL ] .{ 3018249 }[ ABL ] |
+{ 3018280 }[ ABL ] Set Warranty bit (vbmeta)
+{ 3018310 }[ ABL ] GetFooterInfo: Found Footer Info for boot
+{ 3018341 }[ ABL ] Not Using Signer
+{ 3018341 }[ ABL ] GetFooterInfo: Found Footer Info for boot
+{ 3018371 }[ ABL ] The image is not support SignerV2
+{ 3018371 }[ ABL ] boot Updated status 1
+{ 3018402 }[ ABL ] will update ImageStatus 
+{ 3018432 }[ ABL ] 0[0x1]{ 3018432 }[ ABL ] 1[0x1]{ 3018463 }[ ABL ] 2[0x2]{ 3018463 }[ ABL ] 3[0x2]{ 3018463 }[ ABL ] 4[0x0]{ 3018493 }[ ABL ] 5[0x2]{ 3018493 }[ ABL ] 6[0x2]{ 3018524 }[ ABL ] 7[0x2]{ 3018524 }[ ABL ] 8[0x2]{ 3018554 }[ ABL ] 9[0x0]{ 3018554 }[ ABL ] 10[0x1]{ 3018585 }[ ABL ] 11[0x0]{ 3018585 }[ ABL ]  
+ to storage
+{ 3019073 }[ ABL ] [Sec_Lib]ddi : saved
+{ 3019103 }[ ABL ] (Booting) AUTHENTICATE fail but allow Kernel binary: boot
+{ 3019134 }[ ABL ] [WB] KNOX warranty void
+{ 3022916 }[ ABL ] GlibDisplayMessage Set Warranty Bit : Kernel CurrentHeight = 38
+{ 3022946 }[ ABL ] GlibDisplayMessageInternal H=1080, V=2400
+{ 3023709 }[ ABL ] [WB] SetWbHistory reason = 0x33F 
+{ 3023739 }[ ABL ] [WB] Already SET 0x30C 
+{ 3023770 }[ ABL ]  0 { 3023770 }[ ABL ]  0 { 3023800 }[ ABL ]  0 { 3023800 }[ ABL ]  0 { 3023800 }[ ABL ]  0 { 3023831 }[ ABL ]  0 { 3023831 }[ ABL ]  0 { 3023861 }[ ABL ]  0 { 3023861 }[ ABL ]  0 { 3023892 }[ ABL ]  0 { 3023892 }[ ABL ]  0 { 3023922 }[ ABL ]  0 { 3023922 }[ ABL ]  0 { 3023922 }[ ABL ]  0 { 3023953 }[ ABL ]  0 { 3023953 }[ ABL ]  0 { 3023983 }[ ABL ]  |{ 3023983 }[ ABL ] .{ 3024014 }[ ABL ] .{ 3024014 }[ ABL ] .{ 3024014 }[ ABL ] .{ 3024044 }[ ABL ] .{ 3024044 }[ ABL ] .{ 3024075 }[ ABL ] .{ 3024075 }[ ABL ] .{ 3024075 }[ ABL ] .{ 3024105 }[ ABL ] .{ 3024105 }[ ABL ] .{ 3024136 }[ ABL ] .{ 3024136 }[ ABL ] .{ 3024166 }[ ABL ] .{ 3024166 }[ ABL ] .{ 3024166 }[ ABL ] .{ 3024197 }[ ABL ] |
+{ 3024197 }[ ABL ] 43 { 3024227 }[ ABL ] 55 { 3024227 }[ ABL ] 53 { 3024258 }[ ABL ] 54 { 3024258 }[ ABL ] 4F { 3024258 }[ ABL ] 4D { 3024288 }[ ABL ]  0 { 3024288 }[ ABL ]  0 { 3024319 }[ ABL ]  0 { 3024319 }[ ABL ]  0 { 3024349 }[ ABL ]  0 { 3024349 }[ ABL ]  0 { 3024380 }[ ABL ]  0 { 3024380 }[ ABL ]  0 { 3024380 }[ ABL ]  0 { 3024410 }[ ABL ]  0 { 3024410 }[ ABL ]  |{ 3024441 }[ ABL ] C{ 3024441 }[ ABL ] U{ 3024471 }[ ABL ] S{ 3024471 }[ ABL ] T{ 3024471 }[ ABL ] O{ 3024502 }[ ABL ] M{ 3024502 }[ ABL ] .{ 3024532 }[ ABL ] .{ 3024532 }[ ABL ] .{ 3024532 }[ ABL ] .{ 3024563 }[ ABL ] .{ 3024563 }[ ABL ] .{ 3024593 }[ ABL ] .{ 3024593 }[ ABL ] .{ 3024624 }[ ABL ] .{ 3024624 }[ ABL ] .{ 3024624 }[ ABL ] |
+{ 3024654 }[ ABL ]  0 { 3024654 }[ ABL ]  0 { 3024685 }[ ABL ]  0 { 3024685 }[ ABL ]  0 { 3024715 }[ ABL ]  0 { 3024715 }[ ABL ]  0 { 3024715 }[ ABL ]  0 { 3024746 }[ ABL ]  0 { 3024746 }[ ABL ]  0 { 3024776 }[ ABL ]  0 { 3024776 }[ ABL ]  0 { 3024807 }[ ABL ]  0 { 3024807 }[ ABL ]  0 { 3024837 }[ ABL ]  0 { 3024837 }[ ABL ]  0 { 3024837 }[ ABL ]  0 { 3024868 }[ ABL ]  |{ 3024868 }[ ABL ] .{ 3024898 }[ ABL ] .{ 3024898 }[ ABL ] .{ 3024929 }[ ABL ] .{ 3024929 }[ ABL ] .{ 3024929 }[ ABL ] .{ 3024959 }[ ABL ] .{ 3024959 }[ ABL ] .{ 3024990 }[ ABL ] .{ 3024990 }[ ABL ] .{ 3024990 }[ ABL ] .{ 3025020 }[ ABL ] .{ 3025020 }[ ABL ] .{ 3025051 }[ ABL ] .{ 3025051 }[ ABL ] .{ 3025051 }[ ABL ] .{ 3025081 }[ ABL ] |
+{ 3025081 }[ ABL ]  0 { 3025112 }[ ABL ]  0 { 3025112 }[ ABL ]  0 { 3025142 }[ ABL ]  0 { 3025142 }[ ABL ]  0 { 3025173 }[ ABL ]  0 { 3025173 }[ ABL ]  0 { 3025173 }[ ABL ]  0 { 3025203 }[ ABL ]  0 { 3025203 }[ ABL ]  0 { 3025234 }[ ABL ]  0 { 3025234 }[ ABL ]  0 { 3025264 }[ ABL ]  0 { 3025264 }[ ABL ]  0 { 3025264 }[ ABL ]  0 { 3025295 }[ ABL ]  0 { 3025295 }[ ABL ]  |{ 3025325 }[ ABL ] .{ 3025325 }[ ABL ] .{ 3025356 }[ ABL ] .{ 3025356 }[ ABL ] .{ 3025356 }[ ABL ] .{ 3025386 }[ ABL ] .{ 3025386 }[ ABL ] .{ 3025417 }[ ABL ] .{ 3025417 }[ ABL ] .{ 3025417 }[ ABL ] .{ 3025447 }[ ABL ] .{ 3025447 }[ ABL ] .{ 3025478 }[ ABL ] .{ 3025478 }[ ABL ] .{ 3025508 }[ ABL ] .{ 3025508 }[ ABL ] .{ 3025508 }[ ABL ] |
+{ 3025539 }[ ABL ]  0 { 3025539 }[ ABL ]  0 { 3025569 }[ ABL ]  0 { 3025569 }[ ABL ]  0 { 3025600 }[ ABL ]  0 { 3025600 }[ ABL ]  0 { 3025600 }[ ABL ]  0 { 3025630 }[ ABL ]  0 { 3025630 }[ ABL ]  0 { 3025661 }[ ABL ]  0 { 3025661 }[ ABL ]  0 { 3025691 }[ ABL ]  0 { 3025691 }[ ABL ]  0 { 3025691 }[ ABL ]  0 { 3025722 }[ ABL ]  0 { 3025722 }[ ABL ]  0 { 3025752 }[ ABL ]  |{ 3025752 }[ ABL ] .{ 3025783 }[ ABL ] .{ 3025783 }[ ABL ] .{ 3025783 }[ ABL ] .{ 3025813 }[ ABL ] .{ 3025813 }[ ABL ] .{ 3025844 }[ ABL ] .{ 3025844 }[ ABL ] .{ 3025874 }[ ABL ] .{ 3025874 }[ ABL ] .{ 3025874 }[ ABL ] .{ 3025905 }[ ABL ] .{ 3025905 }[ ABL ] .{ 3025935 }[ ABL ] .{ 3025935 }[ ABL ] .{ 3025935 }[ ABL ] .{ 3025966 }[ ABL ] |
+{ 3025966 }[ ABL ]  0 { 3025996 }[ ABL ]  0 { 3025996 }[ ABL ]  0 { 3026027 }[ ABL ]  0 { 3026027 }[ ABL ]  0 { 3026027 }[ ABL ]  0 { 3026057 }[ ABL ]  0 { 3026057 }[ ABL ]  0 { 3026088 }[ ABL ]  0 { 3026088 }[ ABL ]  0 { 3026118 }[ ABL ]  0 { 3026118 }[ ABL ]  0 { 3026149 }[ ABL ]  0 { 3026149 }[ ABL ]  0 { 3026149 }[ ABL ]  0 { 3026179 }[ ABL ]  0 { 3026179 }[ ABL ]  |{ 3026210 }[ ABL ] .{ 3026210 }[ ABL ] .{ 3026240 }[ ABL ] .{ 3026240 }[ ABL ] .{ 3026240 }[ ABL ] .{ 3026271 }[ ABL ] .{ 3026271 }[ ABL ] .{ 3026301 }[ ABL ] .{ 3026301 }[ ABL ] .{ 3026301 }[ ABL ] .{ 3026332 }[ ABL ] .{ 3026332 }[ ABL ] .{ 3026362 }[ ABL ] .{ 3026362 }[ ABL ] .{ 3026393 }[ ABL ] .{ 3026393 }[ ABL ] .{ 3026393 }[ ABL ] |
+{ 3026423 }[ ABL ]  0 { 3026423 }[ ABL ]  0 { 3026454 }[ ABL ]  0 { 3026454 }[ ABL ]  0 { 3026484 }[ ABL ]  0 { 3026484 }[ ABL ]  0 { 3026484 }[ ABL ]  0 { 3026515 }[ ABL ]  0 { 3026515 }[ ABL ]  0 { 3026545 }[ ABL ]  0 { 3026545 }[ ABL ]  0 { 3026576 }[ ABL ]  0 { 3026576 }[ ABL ]  0 { 3026606 }[ ABL ]  0 { 3026606 }[ ABL ]  0 { 3026606 }[ ABL ]  0 { 3026637 }[ ABL ]  |{ 3026637 }[ ABL ] .{ 3026667 }[ ABL ] .{ 3026667 }[ ABL ] .{ 3026698 }[ ABL ] .{ 3026698 }[ ABL ] .{ 3026698 }[ ABL ] .{ 3026728 }[ ABL ] .{ 3026728 }[ ABL ] .{ 3026759 }[ ABL ] .{ 3026759 }[ ABL ] .{ 3026759 }[ ABL ] .{ 3026789 }[ ABL ] .{ 3026789 }[ ABL ] .{ 3026820 }[ ABL ] .{ 3026820 }[ ABL ] .{ 3026820 }[ ABL ] .{ 3026850 }[ ABL ] |
+{ 3026850 }[ ABL ]  0 { 3026881 }[ ABL ]  0 { 3026881 }[ ABL ]  0 { 3026911 }[ ABL ]  0 { 3026911 }[ ABL ]  0 { 3026911 }[ ABL ]  0 { 3026942 }[ ABL ]  0 { 3026942 }[ ABL ]  0 { 3026972 }[ ABL ]  0 { 3026972 }[ ABL ]  0 { 3027003 }[ ABL ]  0 { 3027003 }[ ABL ]  0 { 3027033 }[ ABL ]  0 { 3027033 }[ ABL ]  0 { 3027064 }[ ABL ]  0 { 3027064 }[ ABL ]  0 { 3027094 }[ ABL ]  |{ 3027094 }[ ABL ] .{ 3027125 }[ ABL ] .{ 3027125 }[ ABL ] .{ 3027125 }[ ABL ] .{ 3027155 }[ ABL ] .{ 3027155 }[ ABL ] .{ 3027186 }[ ABL ] .{ 3027186 }[ ABL ] .{ 3027186 }[ ABL ] .{ 3027216 }[ ABL ] .{ 3027216 }[ ABL ] .{ 3027247 }[ ABL ] .{ 3027247 }[ ABL ] .{ 3027277 }[ ABL ] .{ 3027277 }[ ABL ] .{ 3027277 }[ ABL ] .{ 3027308 }[ ABL ] |
+{ 3027308 }[ ABL ]  0 { 3027338 }[ ABL ]  0 { 3027338 }[ ABL ]  0 { 3027369 }[ ABL ]  0 { 3027369 }[ ABL ]  0 { 3027369 }[ ABL ]  0 { 3027399 }[ ABL ]  0 { 3027399 }[ ABL ]  0 { 3027430 }[ ABL ]  0 { 3027430 }[ ABL ]  0 { 3027460 }[ ABL ]  0 { 3027460 }[ ABL ]  0 { 3027491 }[ ABL ]  0 { 3027491 }[ ABL ]  0 { 3027491 }[ ABL ]  0 { 3027521 }[ ABL ]  0 { 3027521 }[ ABL ]  |{ 3027552 }[ ABL ] .{ 3027552 }[ ABL ] .{ 3027582 }[ ABL ] .{ 3027582 }[ ABL ] .{ 3027582 }[ ABL ] .{ 3027613 }[ ABL ] .{ 3027613 }[ ABL ] .{ 3027643 }[ ABL ] .{ 3027643 }[ ABL ] .{ 3027643 }[ ABL ] .{ 3027674 }[ ABL ] .{ 3027674 }[ ABL ] .{ 3027704 }[ ABL ] .{ 3027704 }[ ABL ] .{ 3027704 }[ ABL ] .{ 3027735 }[ ABL ] .{ 3027735 }[ ABL ] |
+{ 3027765 }[ ABL ]  0 { 3027765 }[ ABL ]  0 { 3027796 }[ ABL ]  0 { 3027796 }[ ABL ]  0 { 3027796 }[ ABL ]  0 { 3027826 }[ ABL ]  0 { 3027826 }[ ABL ]  0 { 3027857 }[ ABL ]  0 { 3027857 }[ ABL ]  0 { 3027887 }[ ABL ]  0 { 3027887 }[ ABL ]  0 { 3027918 }[ ABL ]  0 { 3027918 }[ ABL ]  0 { 3027918 }[ ABL ]  0 { 3027948 }[ ABL ]  0 { 3027948 }[ ABL ]  0 { 3027979 }[ ABL ]  |{ 3027979 }[ ABL ] .{ 3028009 }[ ABL ] .{ 3028009 }[ ABL ] .{ 3028009 }[ ABL ] .{ 3028040 }[ ABL ] .{ 3028040 }[ ABL ] .{ 3028070 }[ ABL ] .{ 3028070 }[ ABL ] .{ 3028070 }[ ABL ] .{ 3028101 }[ ABL ] .{ 3028101 }[ ABL ] .{ 3028131 }[ ABL ] .{ 3028131 }[ ABL ] .{ 3028162 }[ ABL ] .{ 3028162 }[ ABL ] .{ 3028162 }[ ABL ] .{ 3028192 }[ ABL ] |
+{ 3028192 }[ ABL ]  0 { 3028223 }[ ABL ]  0 { 3028223 }[ ABL ]  0 { 3028253 }[ ABL ]  0 { 3028253 }[ ABL ]  0 { 3028253 }[ ABL ]  0 { 3028284 }[ ABL ]  0 { 3028284 }[ ABL ]  0 { 3028314 }[ ABL ]  0 { 3028314 }[ ABL ]  0 { 3028345 }[ ABL ]  0 { 3028345 }[ ABL ]  0 { 3028345 }[ ABL ]  0 { 3028375 }[ ABL ]  0 { 3028375 }[ ABL ]  0 { 3028406 }[ ABL ]  0 { 3028406 }[ ABL ]  |{ 3028436 }[ ABL ] .{ 3028436 }[ ABL ] .{ 3028436 }[ ABL ] .{ 3028467 }[ ABL ] .{ 3028467 }[ ABL ] .{ 3028497 }[ ABL ] .{ 3028497 }[ ABL ] .{ 3028528 }[ ABL ] .{ 3028528 }[ ABL ] .{ 3028528 }[ ABL ] .{ 3028558 }[ ABL ] .{ 3028558 }[ ABL ] .{ 3028589 }[ ABL ] .{ 3028589 }[ ABL ] .{ 3028589 }[ ABL ] .{ 3028619 }[ ABL ] .{ 3028619 }[ ABL ] |
+{ 3028650 }[ ABL ]  0 { 3028650 }[ ABL ]  0 { 3028680 }[ ABL ]  0 { 3028680 }[ ABL ]  0 { 3028680 }[ ABL ]  0 { 3028711 }[ ABL ]  0 { 3028711 }[ ABL ]  0 { 3028741 }[ ABL ]  0 { 3028741 }[ ABL ]  0 { 3028772 }[ ABL ]  0 { 3028772 }[ ABL ]  0 { 3028802 }[ ABL ]  0 { 3028802 }[ ABL ]  0 { 3028802 }[ ABL ]  0 { 3028833 }[ ABL ]  0 { 3028833 }[ ABL ]  0 { 3028863 }[ ABL ]  |{ 3028863 }[ ABL ] .{ 3028894 }[ ABL ] .{ 3028894 }[ ABL ] .{ 3028894 }[ ABL ] .{ 3028924 }[ ABL ] .{ 3028924 }[ ABL ] .{ 3028955 }[ ABL ] .{ 3028955 }[ ABL ] .{ 3028955 }[ ABL ] .{ 3028985 }[ ABL ] .{ 3028985 }[ ABL ] .{ 3029016 }[ ABL ] .{ 3029016 }[ ABL ] .{ 3029046 }[ ABL ] .{ 3029046 }[ ABL ] .{ 3029046 }[ ABL ] .{ 3029077 }[ ABL ] |
+{ 3029077 }[ ABL ]  0 { 3029107 }[ ABL ]  0 { 3029107 }[ ABL ]  0 { 3029138 }[ ABL ]  0 { 3029138 }[ ABL ]  0 { 3029138 }[ ABL ]  0 { 3029168 }[ ABL ]  0 { 3029168 }[ ABL ]  0 { 3029199 }[ ABL ]  0 { 3029199 }[ ABL ]  0 { 3029229 }[ ABL ]  0 { 3029229 }[ ABL ]  0 { 3029229 }[ ABL ]  0 { 3029260 }[ ABL ]  0 { 3029260 }[ ABL ]  0 { 3029290 }[ ABL ]  0 { 3029290 }[ ABL ]  |{ 3029321 }[ ABL ] .{ 3029321 }[ ABL ] .{ 3029321 }[ ABL ] .{ 3029351 }[ ABL ] .{ 3029351 }[ ABL ] .{ 3029382 }[ ABL ] .{ 3029382 }[ ABL ] .{ 3029412 }[ ABL ] .{ 3029412 }[ ABL ] .{ 3029412 }[ ABL ] .{ 3029443 }[ ABL ] .{ 3029443 }[ ABL ] .{ 3029473 }[ ABL ] .{ 3029473 }[ ABL ] .{ 3029473 }[ ABL ] .{ 3029504 }[ ABL ] .{ 3029504 }[ ABL ] |
+{ 3029534 }[ ABL ]  0 { 3029534 }[ ABL ]  0 { 3029565 }[ ABL ]  0 { 3029565 }[ ABL ]  0 { 3029565 }[ ABL ]  0 { 3029595 }[ ABL ]  0 { 3029595 }[ ABL ]  0 { 3029626 }[ ABL ]  0 { 3029626 }[ ABL ]  0 { 3029656 }[ ABL ]  0 { 3029656 }[ ABL ]  0 { 3029687 }[ ABL ]  0 { 3029687 }[ ABL ]  0 { 3029687 }[ ABL ]  0 { 3029717 }[ ABL ]  0 { 3029717 }[ ABL ]  0 { 3029748 }[ ABL ]  |{ 3029748 }[ ABL ] .{ 3029778 }[ ABL ] .{ 3029778 }[ ABL ] .{ 3029778 }[ ABL ] .{ 3029809 }[ ABL ] .{ 3029809 }[ ABL ] .{ 3029839 }[ ABL ] .{ 3029839 }[ ABL ] .{ 3029839 }[ ABL ] .{ 3029870 }[ ABL ] .{ 3029870 }[ ABL ] .{ 3029900 }[ ABL ] .{ 3029900 }[ ABL ] .{ 3029931 }[ ABL ] .{ 3029931 }[ ABL ] .{ 3029931 }[ ABL ] .{ 3029961 }[ ABL ] |
+{ 3029961 }[ ABL ]  0 { 3029992 }[ ABL ]  0 { 3029992 }[ ABL ]  0 { 3030022 }[ ABL ]  0 { 3030022 }[ ABL ]  0 { 3030022 }[ ABL ]  0 { 3030053 }[ ABL ]  0 { 3030053 }[ ABL ]  0 { 3030083 }[ ABL ]  0 { 3030083 }[ ABL ]  0 { 3030114 }[ ABL ]  0 { 3030114 }[ ABL ]  0 { 3030114 }[ ABL ]  0 { 3030144 }[ ABL ]  0 { 3030144 }[ ABL ]  0 { 3030175 }[ ABL ]  0 { 3030175 }[ ABL ]  |{ 3030205 }[ ABL ] .{ 3030205 }[ ABL ] .{ 3030205 }[ ABL ] .{ 3030236 }[ ABL ] .{ 3030236 }[ ABL ] .{ 3030266 }[ ABL ] .{ 3030266 }[ ABL ] .{ 3030297 }[ ABL ] .{ 3030297 }[ ABL ] .{ 3030297 }[ ABL ] .{ 3030327 }[ ABL ] .{ 3030327 }[ ABL ] .{ 3030358 }[ ABL ] .{ 3030358 }[ ABL ] .{ 3030358 }[ ABL ] .{ 3030388 }[ ABL ] .{ 3030388 }[ ABL ] |
+{ 3030419 }[ ABL ]  0 { 3030419 }[ ABL ]  0 { 3030449 }[ ABL ]  0 { 3030449 }[ ABL ]  0 { 3030449 }[ ABL ]  0 { 3030480 }[ ABL ]  0 { 3030480 }[ ABL ]  0 { 3030510 }[ ABL ]  0 { 3030510 }[ ABL ]  0 { 3030541 }[ ABL ]  0 { 3030541 }[ ABL ]  0 { 3030541 }[ ABL ]  0 { 3030571 }[ ABL ]  0 { 3030571 }[ ABL ]  0 { 3030602 }[ ABL ]  0 { 3030602 }[ ABL ]  0 { 3030632 }[ ABL ]  |{ 3030632 }[ ABL ] .{ 3030663 }[ ABL ] .{ 3030663 }[ ABL ] .{ 3030663 }[ ABL ] .{ 3030693 }[ ABL ] .{ 3030693 }[ ABL ] .{ 3030724 }[ ABL ] .{ 3030724 }[ ABL ] .{ 3030724 }[ ABL ] .{ 3030754 }[ ABL ] .{ 3030754 }[ ABL ] .{ 3030785 }[ ABL ] .{ 3030785 }[ ABL ] .{ 3030815 }[ ABL ] .{ 3030815 }[ ABL ] .{ 3030815 }[ ABL ] .{ 3030846 }[ ABL ] |
+{ 3030846 }[ ABL ] Set Warranty bit (boot)
+{ 3030876 }[ ABL ] GetFooterInfo: Found Footer Info for dtbo
+{ 3030907 }[ ABL ] Not Using Signer
+{ 3030937 }[ ABL ] GetFooterInfo: Found Footer Info for dtbo
+{ 3030937 }[ ABL ] The image is not support SignerV2
+{ 3030968 }[ ABL ] dtbo Updated status 1
+{ 3030998 }[ ABL ] will update ImageStatus 
+{ 3030998 }[ ABL ] 0[0x1]{ 3031029 }[ ABL ] 1[0x1]{ 3031029 }[ ABL ] 2[0x2]{ 3031059 }[ ABL ] 3[0x2]{ 3031059 }[ ABL ] 4[0x0]{ 3031059 }[ ABL ] 5[0x2]{ 3031090 }[ ABL ] 6[0x2]{ 3031090 }[ ABL ] 7[0x2]{ 3031120 }[ ABL ] 8[0x2]{ 3031120 }[ ABL ] 9[0x0]{ 3031151 }[ ABL ] 10[0x1]{ 3031151 }[ ABL ] 11[0x0]{ 3031181 }[ ABL ]  
+ to storage
+{ 3031639 }[ ABL ] [Sec_Lib]ddi : saved
+{ 3031700 }[ ABL ] (Booting) AUTHENTICATE fail but allow Dtbo binary: dtbo
+{ 3031700 }[ ABL ] [WB] KNOX warranty void
+{ 3035482 }[ ABL ] GlibDisplayMessage Set Warranty Bit : Dtbo CurrentHeight = 38
+{ 3035512 }[ ABL ] GlibDisplayMessageInternal H=1080, V=2400
+{ 3036244 }[ ABL ] [WB] SetWbHistory reason = 0x33F 
+{ 3036244 }[ ABL ] [WB] Already SET 0x30C 
+{ 3036275 }[ ABL ]  0 { 3036305 }[ ABL ]  0 { 3036305 }[ ABL ]  0 { 3036305 }[ ABL ]  0 { 3036336 }[ ABL ]  0 { 3036336 }[ ABL ]  0 { 3036366 }[ ABL ]  0 { 3036366 }[ ABL ]  0 { 3036397 }[ ABL ]  0 { 3036397 }[ ABL ]  0 { 3036397 }[ ABL ]  0 { 3036427 }[ ABL ]  0 { 3036427 }[ ABL ]  0 { 3036458 }[ ABL ]  0 { 3036458 }[ ABL ]  0 { 3036488 }[ ABL ]  0 { 3036488 }[ ABL ]  |{ 3036519 }[ ABL ] .{ 3036519 }[ ABL ] .{ 3036519 }[ ABL ] .{ 3036549 }[ ABL ] .{ 3036549 }[ ABL ] .{ 3036580 }[ ABL ] .{ 3036580 }[ ABL ] .{ 3036580 }[ ABL ] .{ 3036610 }[ ABL ] .{ 3036610 }[ ABL ] .{ 3036641 }[ ABL ] .{ 3036641 }[ ABL ] .{ 3036671 }[ ABL ] .{ 3036671 }[ ABL ] .{ 3036671 }[ ABL ] .{ 3036702 }[ ABL ] .{ 3036702 }[ ABL ] |
+{ 3036732 }[ ABL ] 43 { 3036732 }[ ABL ] 55 { 3036732 }[ ABL ] 53 { 3036763 }[ ABL ] 54 { 3036763 }[ ABL ] 4F { 3036793 }[ ABL ] 4D { 3036793 }[ ABL ]  0 { 3036824 }[ ABL ]  0 { 3036824 }[ ABL ]  0 { 3036854 }[ ABL ]  0 { 3036854 }[ ABL ]  0 { 3036854 }[ ABL ]  0 { 3036885 }[ ABL ]  0 { 3036885 }[ ABL ]  0 { 3036915 }[ ABL ]  0 { 3036915 }[ ABL ]  0 { 3036946 }[ ABL ]  |{ 3036946 }[ ABL ] C{ 3036946 }[ ABL ] U{ 3036976 }[ ABL ] S{ 3036976 }[ ABL ] T{ 3037007 }[ ABL ] O{ 3037007 }[ ABL ] M{ 3037037 }[ ABL ] .{ 3037037 }[ ABL ] .{ 3037068 }[ ABL ] .{ 3037068 }[ ABL ] .{ 3037098 }[ ABL ] .{ 3037098 }[ ABL ] .{ 3037098 }[ ABL ] .{ 3037129 }[ ABL ] .{ 3037129 }[ ABL ] .{ 3037159 }[ ABL ] .{ 3037159 }[ ABL ] |
+{ 3037190 }[ ABL ]  0 { 3037190 }[ ABL ]  0 { 3037190 }[ ABL ]  0 { 3037220 }[ ABL ]  0 { 3037220 }[ ABL ]  0 { 3037251 }[ ABL ]  0 { 3037251 }[ ABL ]  0 { 3037281 }[ ABL ]  0 { 3037281 }[ ABL ]  0 { 3037312 }[ ABL ]  0 { 3037312 }[ ABL ]  0 { 3037312 }[ ABL ]  0 { 3037342 }[ ABL ]  0 { 3037342 }[ ABL ]  0 { 3037373 }[ ABL ]  0 { 3037373 }[ ABL ]  0 { 3037403 }[ ABL ]  |{ 3037403 }[ ABL ] .{ 3037403 }[ ABL ] .{ 3037434 }[ ABL ] .{ 3037434 }[ ABL ] .{ 3037464 }[ ABL ] .{ 3037464 }[ ABL ] .{ 3037495 }[ ABL ] .{ 3037495 }[ ABL ] .{ 3037495 }[ ABL ] .{ 3037525 }[ ABL ] .{ 3037525 }[ ABL ] .{ 3037556 }[ ABL ] .{ 3037556 }[ ABL ] .{ 3037556 }[ ABL ] .{ 3037586 }[ ABL ] .{ 3037586 }[ ABL ] .{ 3037617 }[ ABL ] |
+{ 3037617 }[ ABL ]  0 { 3037647 }[ ABL ]  0 { 3037647 }[ ABL ]  0 { 3037647 }[ ABL ]  0 { 3037678 }[ ABL ]  0 { 3037678 }[ ABL ]  0 { 3037708 }[ ABL ]  0 { 3037708 }[ ABL ]  0 { 3037739 }[ ABL ]  0 { 3037739 }[ ABL ]  0 { 3037739 }[ ABL ]  0 { 3037769 }[ ABL ]  0 { 3037769 }[ ABL ]  0 { 3037800 }[ ABL ]  0 { 3037800 }[ ABL ]  0 { 3037830 }[ ABL ]  0 { 3037830 }[ ABL ]  |{ 3037861 }[ ABL ] .{ 3037861 }[ ABL ] .{ 3037861 }[ ABL ] .{ 3037891 }[ ABL ] .{ 3037891 }[ ABL ] .{ 3037922 }[ ABL ] .{ 3037922 }[ ABL ] .{ 3037922 }[ ABL ] .{ 3037952 }[ ABL ] .{ 3037952 }[ ABL ] .{ 3037983 }[ ABL ] .{ 3037983 }[ ABL ] .{ 3037983 }[ ABL ] .{ 3038013 }[ ABL ] .{ 3038013 }[ ABL ] .{ 3038044 }[ ABL ] .{ 3038044 }[ ABL ] |
+{ 3038074 }[ ABL ]  0 { 3038074 }[ ABL ]  0 { 3038074 }[ ABL ]  0 { 3038105 }[ ABL ]  0 { 3038105 }[ ABL ]  0 { 3038135 }[ ABL ]  0 { 3038135 }[ ABL ]  0 { 3038166 }[ ABL ]  0 { 3038166 }[ ABL ]  0 { 3038166 }[ ABL ]  0 { 3038196 }[ ABL ]  0 { 3038196 }[ ABL ]  0 { 3038227 }[ ABL ]  0 { 3038227 }[ ABL ]  0 { 3038257 }[ ABL ]  0 { 3038257 }[ ABL ]  0 { 3038288 }[ ABL ]  |{ 3038288 }[ ABL ] .{ 3038288 }[ ABL ] .{ 3038318 }[ ABL ] .{ 3038318 }[ ABL ] .{ 3038349 }[ ABL ] .{ 3038349 }[ ABL ] .{ 3038349 }[ ABL ] .{ 3038379 }[ ABL ] .{ 3038379 }[ ABL ] .{ 3038410 }[ ABL ] .{ 3038410 }[ ABL ] .{ 3038440 }[ ABL ] .{ 3038440 }[ ABL ] .{ 3038440 }[ ABL ] .{ 3038471 }[ ABL ] .{ 3038471 }[ ABL ] .{ 3038501 }[ ABL ] |
+{ 3038501 }[ ABL ]  0 { 3038501 }[ ABL ]  0 { 3038532 }[ ABL ]  0 { 3038532 }[ ABL ]  0 { 3038562 }[ ABL ]  0 { 3038562 }[ ABL ]  0 { 3038593 }[ ABL ]  0 { 3038593 }[ ABL ]  0 { 3038623 }[ ABL ]  0 { 3038623 }[ ABL ]  0 { 3038623 }[ ABL ]  0 { 3038654 }[ ABL ]  0 { 3038654 }[ ABL ]  0 { 3038684 }[ ABL ]  0 { 3038684 }[ ABL ]  0 { 3038715 }[ ABL ]  0 { 3038715 }[ ABL ]  |{ 3038715 }[ ABL ] .{ 3038745 }[ ABL ] .{ 3038745 }[ ABL ] .{ 3038776 }[ ABL ] .{ 3038776 }[ ABL ] .{ 3038806 }[ ABL ] .{ 3038806 }[ ABL ] .{ 3038806 }[ ABL ] .{ 3038837 }[ ABL ] .{ 3038837 }[ ABL ] .{ 3038867 }[ ABL ] .{ 3038867 }[ ABL ] .{ 3038867 }[ ABL ] .{ 3038898 }[ ABL ] .{ 3038898 }[ ABL ] .{ 3038928 }[ ABL ] .{ 3038928 }[ ABL ] |
+{ 3038928 }[ ABL ]  0 { 3038959 }[ ABL ]  0 { 3038959 }[ ABL ]  0 { 3038989 }[ ABL ]  0 { 3038989 }[ ABL ]  0 { 3039020 }[ ABL ]  0 { 3039020 }[ ABL ]  0 { 3039050 }[ ABL ]  0 { 3039050 }[ ABL ]  0 { 3039050 }[ ABL ]  0 { 3039081 }[ ABL ]  0 { 3039081 }[ ABL ]  0 { 3039111 }[ ABL ]  0 { 3039111 }[ ABL ]  0 { 3039142 }[ ABL ]  0 { 3039142 }[ ABL ]  0 { 3039142 }[ ABL ]  |{ 3039172 }[ ABL ] .{ 3039172 }[ ABL ] .{ 3039203 }[ ABL ] .{ 3039203 }[ ABL ] .{ 3039233 }[ ABL ] .{ 3039233 }[ ABL ] .{ 3039233 }[ ABL ] .{ 3039264 }[ ABL ] .{ 3039264 }[ ABL ] .{ 3039294 }[ ABL ] .{ 3039294 }[ ABL ] .{ 3039294 }[ ABL ] .{ 3039325 }[ ABL ] .{ 3039325 }[ ABL ] .{ 3039355 }[ ABL ] .{ 3039355 }[ ABL ] .{ 3039386 }[ ABL ] |
+{ 3039386 }[ ABL ]  0 { 3039386 }[ ABL ]  0 { 3039416 }[ ABL ]  0 { 3039416 }[ ABL ]  0 { 3039447 }[ ABL ]  0 { 3039447 }[ ABL ]  0 { 3039477 }[ ABL ]  0 { 3039477 }[ ABL ]  0 { 3039477 }[ ABL ]  0 { 3039508 }[ ABL ]  0 { 3039508 }[ ABL ]  0 { 3039538 }[ ABL ]  0 { 3039538 }[ ABL ]  0 { 3039569 }[ ABL ]  0 { 3039569 }[ ABL ]  0 { 3039599 }[ ABL ]  0 { 3039599 }[ ABL ]  |{ 3039599 }[ ABL ] .{ 3039630 }[ ABL ] .{ 3039630 }[ ABL ] .{ 3039660 }[ ABL ] .{ 3039660 }[ ABL ] .{ 3039660 }[ ABL ] .{ 3039691 }[ ABL ] .{ 3039691 }[ ABL ] .{ 3039721 }[ ABL ] .{ 3039721 }[ ABL ] .{ 3039752 }[ ABL ] .{ 3039752 }[ ABL ] .{ 3039752 }[ ABL ] .{ 3039782 }[ ABL ] .{ 3039782 }[ ABL ] .{ 3039813 }[ ABL ] .{ 3039813 }[ ABL ] |
+{ 3039813 }[ ABL ]  0 { 3039843 }[ ABL ]  0 { 3039843 }[ ABL ]  0 { 3039874 }[ ABL ]  0 { 3039874 }[ ABL ]  0 { 3039904 }[ ABL ]  0 { 3039904 }[ ABL ]  0 { 3039935 }[ ABL ]  0 { 3039935 }[ ABL ]  0 { 3039935 }[ ABL ]  0 { 3039965 }[ ABL ]  0 { 3039965 }[ ABL ]  0 { 3039996 }[ ABL ]  0 { 3039996 }[ ABL ]  0 { 3040026 }[ ABL ]  0 { 3040026 }[ ABL ]  0 { 3040026 }[ ABL ]  |{ 3040057 }[ ABL ] .{ 3040057 }[ ABL ] .{ 3040087 }[ ABL ] .{ 3040087 }[ ABL ] .{ 3040118 }[ ABL ] .{ 3040118 }[ ABL ] .{ 3040118 }[ ABL ] .{ 3040148 }[ ABL ] .{ 3040148 }[ ABL ] .{ 3040179 }[ ABL ] .{ 3040179 }[ ABL ] .{ 3040179 }[ ABL ] .{ 3040209 }[ ABL ] .{ 3040209 }[ ABL ] .{ 3040240 }[ ABL ] .{ 3040240 }[ ABL ] .{ 3040270 }[ ABL ] |
+{ 3040270 }[ ABL ]  0 { 3040270 }[ ABL ]  0 { 3040301 }[ ABL ]  0 { 3040301 }[ ABL ]  0 { 3040331 }[ ABL ]  0 { 3040331 }[ ABL ]  0 { 3040362 }[ ABL ]  0 { 3040362 }[ ABL ]  0 { 3040362 }[ ABL ]  0 { 3040392 }[ ABL ]  0 { 3040392 }[ ABL ]  0 { 3040423 }[ ABL ]  0 { 3040423 }[ ABL ]  0 { 3040453 }[ ABL ]  0 { 3040453 }[ ABL ]  0 { 3040484 }[ ABL ]  0 { 3040484 }[ ABL ]  |{ 3040484 }[ ABL ] .{ 3040514 }[ ABL ] .{ 3040514 }[ ABL ] .{ 3040545 }[ ABL ] .{ 3040545 }[ ABL ] .{ 3040545 }[ ABL ] .{ 3040575 }[ ABL ] .{ 3040575 }[ ABL ] .{ 3040606 }[ ABL ] .{ 3040606 }[ ABL ] .{ 3040636 }[ ABL ] .{ 3040636 }[ ABL ] .{ 3040636 }[ ABL ] .{ 3040667 }[ ABL ] .{ 3040667 }[ ABL ] .{ 3040697 }[ ABL ] .{ 3040697 }[ ABL ] |
+{ 3040697 }[ ABL ]  0 { 3040728 }[ ABL ]  0 { 3040728 }[ ABL ]  0 { 3040758 }[ ABL ]  0 { 3040758 }[ ABL ]  0 { 3040789 }[ ABL ]  0 { 3040789 }[ ABL ]  0 { 3040789 }[ ABL ]  0 { 3040819 }[ ABL ]  0 { 3040819 }[ ABL ]  0 { 3040850 }[ ABL ]  0 { 3040850 }[ ABL ]  0 { 3040880 }[ ABL ]  0 { 3040880 }[ ABL ]  0 { 3040911 }[ ABL ]  0 { 3040911 }[ ABL ]  0 { 3040911 }[ ABL ]  |{ 3040941 }[ ABL ] .{ 3040941 }[ ABL ] .{ 3040972 }[ ABL ] .{ 3040972 }[ ABL ] .{ 3041002 }[ ABL ] .{ 3041002 }[ ABL ] .{ 3041002 }[ ABL ] .{ 3041033 }[ ABL ] .{ 3041033 }[ ABL ] .{ 3041063 }[ ABL ] .{ 3041063 }[ ABL ] .{ 3041063 }[ ABL ] .{ 3041094 }[ ABL ] .{ 3041094 }[ ABL ] .{ 3041124 }[ ABL ] .{ 3041124 }[ ABL ] .{ 3041155 }[ ABL ] |
+{ 3041155 }[ ABL ]  0 { 3041155 }[ ABL ]  0 { 3041185 }[ ABL ]  0 { 3041185 }[ ABL ]  0 { 3041216 }[ ABL ]  0 { 3041216 }[ ABL ]  0 { 3041246 }[ ABL ]  0 { 3041246 }[ ABL ]  0 { 3041246 }[ ABL ]  0 { 3041277 }[ ABL ]  0 { 3041277 }[ ABL ]  0 { 3041307 }[ ABL ]  0 { 3041307 }[ ABL ]  0 { 3041338 }[ ABL ]  0 { 3041338 }[ ABL ]  0 { 3041368 }[ ABL ]  0 { 3041368 }[ ABL ]  |{ 3041368 }[ ABL ] .{ 3041399 }[ ABL ] .{ 3041399 }[ ABL ] .{ 3041429 }[ ABL ] .{ 3041429 }[ ABL ] .{ 3041429 }[ ABL ] .{ 3041460 }[ ABL ] .{ 3041460 }[ ABL ] .{ 3041490 }[ ABL ] .{ 3041490 }[ ABL ] .{ 3041521 }[ ABL ] .{ 3041521 }[ ABL ] .{ 3041521 }[ ABL ] .{ 3041551 }[ ABL ] .{ 3041551 }[ ABL ] .{ 3041582 }[ ABL ] .{ 3041582 }[ ABL ] |
+{ 3041582 }[ ABL ]  0 { 3041612 }[ ABL ]  0 { 3041612 }[ ABL ]  0 { 3041643 }[ ABL ]  0 { 3041643 }[ ABL ]  0 { 3041673 }[ ABL ]  0 { 3041673 }[ ABL ]  0 { 3041673 }[ ABL ]  0 { 3041704 }[ ABL ]  0 { 3041704 }[ ABL ]  0 { 3041734 }[ ABL ]  0 { 3041734 }[ ABL ]  0 { 3041765 }[ ABL ]  0 { 3041765 }[ ABL ]  0 { 3041795 }[ ABL ]  0 { 3041795 }[ ABL ]  0 { 3041795 }[ ABL ]  |{ 3041826 }[ ABL ] .{ 3041826 }[ ABL ] .{ 3041856 }[ ABL ] .{ 3041856 }[ ABL ] .{ 3041887 }[ ABL ] .{ 3041887 }[ ABL ] .{ 3041887 }[ ABL ] .{ 3041917 }[ ABL ] .{ 3041917 }[ ABL ] .{ 3041948 }[ ABL ] .{ 3041948 }[ ABL ] .{ 3041948 }[ ABL ] .{ 3041978 }[ ABL ] .{ 3041978 }[ ABL ] .{ 3042009 }[ ABL ] .{ 3042009 }[ ABL ] .{ 3042009 }[ ABL ] |
+{ 3042039 }[ ABL ]  0 { 3042039 }[ ABL ]  0 { 3042070 }[ ABL ]  0 { 3042070 }[ ABL ]  0 { 3042100 }[ ABL ]  0 { 3042100 }[ ABL ]  0 { 3042131 }[ ABL ]  0 { 3042131 }[ ABL ]  0 { 3042131 }[ ABL ]  0 { 3042161 }[ ABL ]  0 { 3042161 }[ ABL ]  0 { 3042192 }[ ABL ]  0 { 3042192 }[ ABL ]  0 { 3042222 }[ ABL ]  0 { 3042222 }[ ABL ]  0 { 3042222 }[ ABL ]  0 { 3042253 }[ ABL ]  |{ 3042253 }[ ABL ] .{ 3042283 }[ ABL ] .{ 3042283 }[ ABL ] .{ 3042314 }[ ABL ] .{ 3042314 }[ ABL ] .{ 3042314 }[ ABL ] .{ 3042344 }[ ABL ] .{ 3042344 }[ ABL ] .{ 3042375 }[ ABL ] .{ 3042375 }[ ABL ] .{ 3042375 }[ ABL ] .{ 3042405 }[ ABL ] .{ 3042405 }[ ABL ] .{ 3042436 }[ ABL ] .{ 3042436 }[ ABL ] .{ 3042466 }[ ABL ] .{ 3042466 }[ ABL ] |
+{ 3042466 }[ ABL ]  0 { 3042497 }[ ABL ]  0 { 3042497 }[ ABL ]  0 { 3042527 }[ ABL ]  0 { 3042527 }[ ABL ]  0 { 3042558 }[ ABL ]  0 { 3042558 }[ ABL ]  0 { 3042558 }[ ABL ]  0 { 3042588 }[ ABL ]  0 { 3042588 }[ ABL ]  0 { 3042619 }[ ABL ]  0 { 3042619 }[ ABL ]  0 { 3042649 }[ ABL ]  0 { 3042649 }[ ABL ]  0 { 3042680 }[ ABL ]  0 { 3042680 }[ ABL ]  0 { 3042680 }[ ABL ]  |{ 3042710 }[ ABL ] .{ 3042710 }[ ABL ] .{ 3042741 }[ ABL ] .{ 3042741 }[ ABL ] .{ 3042741 }[ ABL ] .{ 3042771 }[ ABL ] .{ 3042771 }[ ABL ] .{ 3042802 }[ ABL ] .{ 3042802 }[ ABL ] .{ 3042832 }[ ABL ] .{ 3042832 }[ ABL ] .{ 3042832 }[ ABL ] .{ 3042863 }[ ABL ] .{ 3042863 }[ ABL ] .{ 3042893 }[ ABL ] .{ 3042893 }[ ABL ] .{ 3042893 }[ ABL ] |
+{ 3042924 }[ ABL ]  0 { 3042924 }[ ABL ]  0 { 3042954 }[ ABL ]  0 { 3042954 }[ ABL ]  0 { 3042985 }[ ABL ]  0 { 3042985 }[ ABL ]  0 { 3042985 }[ ABL ]  0 { 3043015 }[ ABL ]  0 { 3043015 }[ ABL ]  0 { 3043046 }[ ABL ]  0 { 3043046 }[ ABL ]  0 { 3043076 }[ ABL ]  0 { 3043076 }[ ABL ]  0 { 3043107 }[ ABL ]  0 { 3043107 }[ ABL ]  0 { 3043107 }[ ABL ]  0 { 3043137 }[ ABL ]  |{ 3043137 }[ ABL ] .{ 3043168 }[ ABL ] .{ 3043168 }[ ABL ] .{ 3043198 }[ ABL ] .{ 3043198 }[ ABL ] .{ 3043198 }[ ABL ] .{ 3043229 }[ ABL ] .{ 3043229 }[ ABL ] .{ 3043259 }[ ABL ] .{ 3043259 }[ ABL ] .{ 3043259 }[ ABL ] .{ 3043290 }[ ABL ] .{ 3043290 }[ ABL ] .{ 3043320 }[ ABL ] .{ 3043320 }[ ABL ] .{ 3043320 }[ ABL ] .{ 3043351 }[ ABL ] |
+{ 3043351 }[ ABL ] Set Warranty bit (dtbo)
+{ 3043381 }[ ABL ] IsUnlocked : (1)
+{ 3043717 }[ ABL ] Boot State is : 1
+{ 3043778 }[ ABL ] Entree_Of_Downoad is Set
+{ 3043778 }[ ABL ] GlibBltOperationFillBgColor : Color(1) 
+{ 4738053 }[ ABL ] ==== GlibDrawBootImage Start(4740) ==== 
+{ 4738144 }[ ABL ] clear 1080,2400 
+{ 4752296 }[ ABL ] GlibDrawBootImage : IMAGE_BLACK|IMAGE_NETWORK_DEFAULT 
+{ 4766326 }[ ABL ] ==== GlibDrawBootImage Finish(4768) ====
+{ 4769437 }[ ABL ] TZ informed of recovery status: 0
+{ 4769956 }[ ABL ] Memory Base Address: 0x80000000
+{ 5119974 }[ ABL ] Decompressing kernel image total time: 349 ms
+{ 5120187 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = 1
+{ 5120218 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = 2
+{ 5120279 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = 3
+{ 5120309 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = 5
+{ 5120370 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = 6
+{ 5120401 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = 9
+{ 5120462 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = A
+{ 5120492 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = B
+{ 5120553 }[ ABL ] FindBestMatch GetBoardRev = D, DtSubType = C
+{ 5121712 }[ ABL ] Override DTB: GetBlkIOHandles failed loading user_dtbo!
+{ 5387367 }[ ABL ] Apply Overlay total time: 266 ms 
+{ 5388343 }[ ABL ] UFS Vendor : SAMSUNG
+{ 5388343 }[ ABL ] FW rev     : 0002
+{ 5388374 }[ ABL ] Product    : KM2V7001CM-B706
+{ 5388404 }[ ABL ] UFS MD     : 0219
+[CCIC] ccic is not ready!
+{ 5388801 }[ ABL ]  CheckActive: 0
+{ 5388831 }[ ABL ]  FgGetFgReset: 0
+{ 5389990 }[ ABL ] Unknown DumpSink(0x0)
+{ 5390722 }[ ABL ] [serialno] change to barcode serialnum
+{ 5391058 }[ ABL ] [UCS] ucs flag is Unknown
+{ 5391088 }[ ABL ] [UCS] ucs flag : 00 00 00 00
+{ 5391119 }[ ABL ] [UCS] ucs_value  : 0
+{ 5391149 }[ ABL ] [WP] Value : 0x33F,0x0,0x0
+{ 5393376 }[ ABL ] ChgGetFactoryMode: 0
+{ 5393406 }[ ABL ] Default Fac Model Name : SM-A705F
+{ 5393437 }[ ABL ] product_name : SM-A705F
+{ 5393437 }[ ABL ] CONFIG_SEC_PRODUCT_NAME : SM-A705F, product_name : SM-A705F
+{ 5393498 }[ ABL ] 
+{ 5406979 }[ ABL ] RAM Partitions
+{ 5407009 }[ ABL ] Add Base: 0x0000000080000000 Available Length: 0x0000000080000000 
+{ 5407162 }[ ABL ] Add Base: 0x0000000100000000 Available Length: 0x00000000FCB00000 
+{ 5411737 }[ ABL ] ERROR: Could not get splash memory region node
+{ 5461970 }[ ABL ] GetDdiBinaryTypeInt: will return 0x33F
+{ 5462001 }[ ABL ] kywzoro 1 831
+{ 5465996 }[ ABL ] GetDdiBinaryTypeInt: will return 0x33F
+{ 5466484 }[ ABL ] Update Device Tree total time: 73 ms 
+{ 5486828 }[ ABL ] [WP] Value : 0x33F,0x0,0x0
+{ 5490488 }[ ABL ] [USWWP] Success, #1 is locked(Success) 1
+{ 5490945 }[ ABL ] [USWWP] Success, #2 is locked(Success) 1
+{ 5491433 }[ ABL ] [USWWP] Success, #3 is locked(Success) 1
+{ 5513912 }[ ABL ] [USEWP] Value : 0x0(1:0)
+{ 5513942 }[ ABL ] [USEWP] Already clear SecureWP
+{ 5516291 }[ ABL ] [USEWP] Result : 0x0(1:0)
+{ 5517816 }[ ABL ] Bksecapp shutdown success status=0, AppId=0
+{ 5517877 }[ ABL ] [GetCustomLogoPx]: 1080:2400 
+{ 5542307 }[ ABL ] 
+Shutting Down UEFI Boot Services: 5545 ms
+{ 5544137 }[ ABL ] LogFlush:SecDebugLog Flushing
+Start EBS        [ 5555] 
+displaydriverlib_init ++: ndx=0
+displaydriverlib_init HW_REV : 0xD, ndx=0
+S6E3FC2_AMS670TA01_FHD_octa_init HW_REV = 13
+S6E3FC2_AMS670TA01_FHD_octa_init
+PBA_BOOTING_FHD_init
+displaydriverlib_init --: ndx=0
+displaydriverlib_init ++: ndx=1
+displaydriverlib_init HW_REV : 0xD, ndx=1
+PBA_BOOTING_FHD_init
+displaydriverlib_init --: ndx=1
+MDPLibProfile: splash enabled
+BDS: LogFs sync skipped, Unsupported
+App Log Flush : 0 ms
+Exit EBS        [ 5560] UEFI End
+    

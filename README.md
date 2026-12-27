@@ -5,6 +5,10 @@ build từ source, rootfs cài vào UFS (phân vùng USERDATA), giao diện Sxmo
 
 English: [README.en.md](README.en.md), [INSTALL.en.md](INSTALL.en.md).
 
+> **Dự án dừng tại đây (2026-12-27).** Chuyển tiếp sang dự án OS mới cho a70:
+> tài sản tái sử dụng, trạng thái máy, bài học sống còn và lộ trình — xem
+> [HANDOVER.md](HANDOVER.md). Blobs kernel/boot đã build nằm trong `artifacts/`.
+
 ## Kernel mainline (mặc định từ 2026-11-23)
 
 Máy chạy mặc định **Linux 7.3.4 mainline** (phân vùng RECOVERY); kernel downstream 4.14 vẫn nằm ở BOOT làm đường lùi.
