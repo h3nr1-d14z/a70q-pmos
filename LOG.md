@@ -2,6 +2,16 @@
 
 postmarketOS trên Galaxy A70 (a70q). Chi tiết từng lỗi: `ERRORS.md`; hướng dẫn: `pmos/README.md`.
 
+## 2026-12-27 — ⛔ DỪNG DỰ ÁN — chuyển sang OS mới
+- Chốt lại mọi thứ, push `edcd9bc`: `HANDOVER.md` (trạng thái, tài sản tái sử dụng cho OS mới
+  cho a70, 10 bài học sống còn, 3 lộ trình, thứ tự bring-up đã chứng minh) + `artifacts/`
+  (Image.gz/config/System.map/modules/boot-mainline r76, boot-r23 downstream, pit.txt,
+  last_kmsg, a70q-btinit, halium-boot tham khảo).
+- Kernel blobs + hình boot chỉ còn trên GitHub (repo đã độc lập với Mac volumes) — clone là
+  build lại được ngay: `pmos/mainline/build.sh`.
+- Dự án pmOS/mainline đóng tại device r76; dự án mới: OS mới toanh cho a70 — điểm bắt đầu
+  và lộ trình A/B/C trong HANDOVER.md.
+
 ## 2026-11-13 tối — Kernel tự build boot được (k0, k1)
 - Bỏ cây 4.14.261 (lineage-18.1); dùng a70q-lineage `lineage-22.2` @ 699d9d7da = source của blob LOS (config + DTB khớp 100%)
 - k0 (tái tạo) và k1 (+DEVTMPFS) đều boot LOS; k1 xác nhận qua adb: `a70q@pmos`, Ubuntu clang 19.1.1, devtmpfs có
