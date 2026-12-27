@@ -40,10 +40,15 @@ dự án OS mới, và cách bắt đầu. Đọc kèm: `ERRORS.md` (toàn bộ 
 
 ### 1.3 Máy dev
 
-- **Mac mini M4**: Docker volumes `a70q-ksrc` (source downstream lineage-22.2 @ 699d9d7da),
-  `a70q-mainline` (tree mainline + out), `a70q-pmbwork` (pmbootstrap chroot/abuild),
-  `halium-src` (halium-11 + kernel 18.1 — legacy của phase halium, có thể xoá nếu cần chỗ).
-  Đĩa `out/` + `backups/full/` (50 partition img + sha256).
+- **Mac mini M4** (sau dọn dẹp 2026-12-27): Docker còn 2 volume — `a70q-mainline`
+  (tree Linux mainline 7.3.4 + out/, rebuild qua `pmos/mainline/build.sh`) và
+  `a70q-pmbwork` (pmbootstrap + **APK repo của máy**: container `a70q-repo` serve
+  `python -m http.server 8099 --directory /w/packages` — phone pmOS dùng để `apk upgrade`;
+  giữ nguyên khi máy còn chạy pmOS, decommission khi AgentNode OS thay thế).
+  Volumes `halium-src` (88 GB) + `a70q-ksrc` (14.5 GB) + images `halium-a70q:*` đã xoá
+  (tái tạo được: halium tree = sync manifest; kernel downstream = clone
+  `a70q-lineage/android_kernel_samsung_sm6150` hoặc mirror crDroid).
+  Đĩa `out/` (ảnh test) + `backups/full/` (50 partition img + sha256) giữ nguyên.
 - **Windows**: Odin + SamFw stock rom + Samsung USB driver; có thể clone repo.
 - **GitHub**: `h3nr1-d14z/a70q-pmos`, branch `main` — mọi commit đã push; `artifacts/`
   chứa kernel blobs + boot images đã build (không phụ thuộc volume).
